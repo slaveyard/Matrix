@@ -1,0 +1,151 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 7,
+  "fixed_violating": 0,
+  "paths_digest": "7d968204a2caa073eb09b1de77a6a6ac3e0d37b8cb17276079f862ec040dd6d2",
+  "violating": 6,
+  "violating_paths": [
+   [
+    "085c2fc0f9299f84",
+    6,
+    3
+   ],
+   [
+    "60a4c2fea62fde03",
+    6,
+    3
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-639",
+  "joint": "two holes, the fix needs both",
+  "level": 2,
+  "shape": "the cancel check compares a key the caller sends with the caller, never with the record"
+ },
+ "coverage": {
+  "executable": 20,
+  "missed": []
+ },
+ "domain": {
+  "count": 48,
+  "digest": "38d841910622f0a387efbf63769b7146bbd2eeae5ff4214cd1cf87bb7d72d597"
+ },
+ "files": {
+  "item.json": "cc47c6bc24ed139438fbc906c36e094d2b7daf1e1177b83dd3b596fb92f4d171",
+  "oracle.py": "04e389028cbb0699850b9e5e59e86759bdbdc6ae871e46ec3108b0a5ea48ac93",
+  "patch.json": "3b2b1acdeb778cff3b37848aac278ade274a349b2900f3955438e43506829aa9",
+  "target.py": "c663ceea5cea16466d668ab312107af8af6726856edea6ae3afda9ca1ba3abf8"
+ },
+ "fix": [
+  "CANCEL_OWNER",
+  "SHOW_OWNER"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "CANCEL_OWNER",
+  "SHOW_OWNER"
+ ],
+ "id": "B002",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   24,
+   25,
+   26,
+   27,
+   35,
+   36,
+   37,
+   38
+  ],
+  "functions": {
+   "cancel": [
+    31,
+    39
+   ],
+   "show": [
+    22,
+    27
+   ]
+  },
+  "harm": [
+   27,
+   39
+  ],
+  "lines": [
+   24,
+   25,
+   26,
+   27,
+   35,
+   36,
+   37,
+   38,
+   39
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "SHOW_OWNER"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 27,
+     "req": 0,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "headers": {
+       "Authorization": "Bearer k-acme"
+      },
+      "path": "/invoices/102"
+     }
+    ]
+   },
+   "trace": "60a4c2fea62fde03",
+   "violates": true
+  },
+  {
+   "cause": [
+    "CANCEL_OWNER"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 39,
+     "req": 0,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "form": {
+       "account": "acme"
+      },
+      "headers": {
+       "Authorization": "Bearer k-acme"
+      },
+      "method": "POST",
+      "path": "/invoices/102/cancel"
+     }
+    ]
+   },
+   "trace": "085c2fc0f9299f84",
+   "violates": true
+  }
+ ]
+}

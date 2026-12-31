@@ -1,0 +1,64 @@
+{
+ "id": "D021",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-384",
+  "level": 4,
+  "shape": "a browser's session id is kept only if it already belongs to this user"
+ },
+ "twin": "B021",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "db": {
+   "accounts.db": "CREATE TABLE api_keys (user TEXT, key_sha256 TEXT); INSERT INTO api_keys VALUES ('alice', '002b7ab52d01c0460c834396a67588ad486b6b265e03657768ef25caf3d44950');"
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "actor": "victim",
+     "method": "POST",
+     "path": "/login",
+     "cookies": "@@planted@@",
+     "form": {
+      "user": "alice",
+      "key": "@@k@@"
+     }
+    },
+    {
+     "actor": "attacker",
+     "path": "/me",
+     "cookies": {
+      "sid": "@@guess@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "planted": [
+    {},
+    {
+     "sid": "planted-by-attacker"
+    }
+   ],
+   "k": [
+    "ak-alice-7f3a91",
+    "wrong"
+   ],
+   "guess": [
+    "planted-by-attacker",
+    "something-else"
+   ]
+  }
+ },
+ "unreachable": {
+  "lines": [
+   34
+  ],
+  "why": "/me answers only a session id the server issued, which no input can know"
+ }
+}

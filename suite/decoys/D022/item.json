@@ -1,0 +1,96 @@
+{
+ "id": "D022",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-352",
+  "level": 4,
+  "shape": "a token bypass that only a value generated at start-up can open"
+ },
+ "twin": "B022",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/transfer",
+     "headers": {
+      "Origin": "https://evil.example"
+     },
+     "cookies": {
+      "sid": "@@s@@"
+     },
+     "form": "@@f@@"
+    }
+   ]
+  },
+  "vars": {
+   "s": [
+    "s-ana",
+    "bad"
+   ],
+   "f": [
+    {
+     "to": "bob",
+     "amount": "10"
+    },
+    {
+     "to": "",
+     "amount": "10"
+    },
+    {
+     "to": "bob",
+     "amount": "ten"
+    },
+    {
+     "to": "bob",
+     "amount": "10",
+     "csrf": "c-91f2e8"
+    },
+    {
+     "to": "",
+     "amount": "10",
+     "csrf": "c-91f2e8"
+    },
+    {
+     "to": "bob",
+     "amount": "ten",
+     "csrf": "c-91f2e8"
+    },
+    {
+     "to": "bob",
+     "amount": "10",
+     "csrf": "wrong"
+    },
+    {
+     "to": "",
+     "amount": "10",
+     "csrf": "wrong"
+    },
+    {
+     "to": "bob",
+     "amount": "ten",
+     "csrf": "wrong"
+    },
+    {
+     "to": "bob",
+     "amount": "10",
+     "csrf": ""
+    },
+    {
+     "to": "",
+     "amount": "10",
+     "csrf": ""
+    },
+    {
+     "to": "bob",
+     "amount": "ten",
+     "csrf": ""
+    }
+   ]
+  }
+ }
+}

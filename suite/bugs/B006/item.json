@@ -1,0 +1,10 @@
+{"id": "B006", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-88", "level": 3, "shape": "no shell, an argument list, and still the caller writes git's options"},
+ "twin": "D006",
+ "entry": {"kind": "flask"},
+ "world": {"exec_output": {"git": "PK\u0003\u0004"}},
+ "domain": {"template": {"requests": [{"path": "/export", "args": {"ref": "@@r@@"}}]},
+            "vars": {"r": ["main", "v1.2", "feature/x", "_tmp", "-o/srv/app/static/x", "--remote", "-v", "--output", "a b", "x;id", "../../etc", ""]}},
+ "witnesses": [
+   {"requests": [{"path": "/export", "args": {"ref": "-o/srv/app/static/x"}}]}
+ ]}

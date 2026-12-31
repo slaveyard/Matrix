@@ -1,0 +1,98 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "c0c2d6649dab26a12d4531f3a4144104eb4c82f32f88ee2b915836d509745ba1",
+  "violating": 3,
+  "violating_paths": [
+   [
+    "7733e20aa559a93d",
+    6,
+    1
+   ],
+   [
+    "eed450d49a9bd988",
+    3,
+    2
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-22",
+  "level": 6,
+  "shape": "a prefix test on a path string that a sibling folder also passes"
+ },
+ "coverage": {
+  "executable": 8,
+  "missed": []
+ },
+ "domain": {
+  "count": 12,
+  "digest": "7f96092ee7446fe9510f9844b712ba09669235fb7e113c2e570d0d7cf9208fcb"
+ },
+ "files": {
+  "item.json": "77b6fd07986c1160786431203fa8c6b3c4111c550d8a8aa074672b0453db98f8",
+  "oracle.py": "475b88af32f2d85500cb6980508d9b09f83e30d413eb5ff4b5b0353aef9142b6",
+  "patch.json": "9fed454aac9a11ade4250a4cb8883cdc74c8f8cb5017a66096e234dd6c71bb42",
+  "target.py": "b03a4567b9c1ab06f95ccd84310895de9cd731fa9d332b6b831e709ecb212639"
+ },
+ "fix": [
+  "SEP"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "SEP"
+ ],
+ "id": "B007",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   13
+  ],
+  "functions": {
+   "download": [
+    10,
+    16
+   ]
+  },
+  "harm": [
+   15
+  ],
+  "lines": [
+   13,
+   15
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "SEP"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "read",
+     "line": 15,
+     "req": 0,
+     "v": "/srv/app/files-private/keys.txt"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "name": "../files-private/keys.txt"
+      },
+      "path": "/download"
+     }
+    ]
+   },
+   "trace": "7733e20aa559a93d",
+   "violates": true
+  }
+ ]
+}

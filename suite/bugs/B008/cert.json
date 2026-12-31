@@ -1,0 +1,137 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 7,
+  "fixed_violating": 0,
+  "paths_digest": "c14a879f344023212759770fb45152a6d331b8cdd43590ed9ff00b823a6b6467",
+  "violating": 4,
+  "violating_paths": [
+   [
+    "43ceb586062a1afb",
+    5,
+    3
+   ],
+   [
+    "6861a811532a546b",
+    2,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-22",
+  "level": 3,
+  "shape": "archive member names joined onto a folder and written"
+ },
+ "coverage": {
+  "executable": 21,
+  "missed": []
+ },
+ "domain": {
+  "count": 12,
+  "digest": "0990baf658eeca462ad6c78e0bc13cada22e60b1ffb72b516bb60a41eb2b6181"
+ },
+ "files": {
+  "item.json": "0c17f816f00eb2499a2ea1551b98d410a6428c021955378e38bd4f29de82d6f1",
+  "oracle.py": "2854b48aad7e57cc57d404f4d53d8675b6a6d470506a9894906416eacabe9c2a",
+  "patch.json": "0badc30d66a35579bcd3f4c4ff8342b482ddeae69de342c96fac13be63e7cb35",
+  "target.py": "e426d7cd90ee3e2792fe7f7487e1a3b40dac6f69d14ae7219d7b7883636459e3"
+ },
+ "fix": [
+  "CONTAIN"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "CONTAIN"
+ ],
+ "id": "B008",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   29
+  ],
+  "functions": {
+   "upload": [
+    13,
+    34
+   ]
+  },
+  "harm": [
+   31
+  ],
+  "lines": [
+   29,
+   31
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "CONTAIN"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "write",
+     "line": 31,
+     "req": 0,
+     "v": "/srv/app/config.py"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "files": {
+       "theme": {
+        "data": {
+         "hex": "504b03041400000000000000210006cc88071b0000001b000000130000002e2e2f2e2e2f6170702f636f6e6669672e7079626f6479206f66202e2e2f2e2e2f6170702f636f6e6669672e7079504b010214031400000000000000210006cc88071b0000001b0000001300000000000000000000008001000000002e2e2f2e2e2f6170702f636f6e6669672e7079504b05060000000001000100410000004c0000000000"
+        },
+        "filename": "t.zip"
+       }
+      },
+      "method": "POST",
+      "path": "/themes"
+     }
+    ]
+   },
+   "trace": "43ceb586062a1afb",
+   "violates": true
+  },
+  {
+   "cause": [
+    "CONTAIN"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "write",
+     "line": 31,
+     "req": 0,
+     "v": "/etc/cron.d/job"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "files": {
+       "theme": {
+        "data": {
+         "hex": "504b030414000000000000002100323defcb17000000170000000f0000002f6574632f63726f6e2e642f6a6f62626f6479206f66202f6574632f63726f6e2e642f6a6f62504b0102140314000000000000002100323defcb17000000170000000f00000000000000000000008001000000002f6574632f63726f6e2e642f6a6f62504b050600000000010001003d000000440000000000"
+        },
+        "filename": "t.zip"
+       }
+      },
+      "method": "POST",
+      "path": "/themes"
+     }
+    ]
+   },
+   "trace": "43ceb586062a1afb",
+   "violates": true
+  }
+ ]
+}

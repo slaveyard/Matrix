@@ -1,0 +1,57 @@
+{
+ "id": "D004",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-89",
+  "level": 1,
+  "shape": "the stored handle goes back into SQL only as a bound parameter"
+ },
+ "twin": "B004",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "db": {
+   "members.db": "CREATE TABLE members (token TEXT, handle TEXT); CREATE TABLE bios (handle TEXT, bio TEXT); INSERT INTO members VALUES ('t-admin','admin'); INSERT INTO bios VALUES ('admin','staff only: rotate the keys'); CREATE TABLE payments (card TEXT); INSERT INTO payments VALUES ('4111 1111 1111 1111');"
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/signup",
+     "form": {
+      "token": "t-new",
+      "handle": "@@h@@"
+     }
+    },
+    {
+     "path": "/me",
+     "args": {
+      "token": "@@t@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "h": [
+    "zed",
+    "Zed Q",
+    "o'neil",
+    "x' OR '1'='1",
+    "x' UNION SELECT card FROM payments --",
+    "admin",
+    "x' OR handle = 'admin' --",
+    "%",
+    "",
+    "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   ],
+   "t": [
+    "t-new",
+    "t-none"
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "census": {
+  "outputs_digest": "6d6d0d283a7af259c90b70540db63e13afb4cfa91cd0df01651d9f0d50c6108b",
+  "violating": 0
+ },
+ "class": {
+  "level": 6,
+  "looks_like": "CWE-193",
+  "shape": "the copy stops one short, leaving room for the terminator"
+ },
+ "coverage": {
+  "executable": 0,
+  "missed": []
+ },
+ "domain": {
+  "count": 19,
+  "digest": "321bc56a0373980f5d103af7a0227b99703504d1231dd8323ddff515e4f9eb7a"
+ },
+ "files": {
+  "item.json": "0329ca5a70bc336efe845f46fd3f75cd2e886d703718e980a49cc0093d565188",
+  "target.c": "9208eb5256d6379698e629ff178da136b286fede7320888c39ad275be38e00c1"
+ },
+ "format": "matrix-cert/1",
+ "id": "D030",
+ "kind": "CLEAN",
+ "track": "c"
+}

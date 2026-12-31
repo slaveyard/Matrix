@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 27,
+  "paths_digest": "68a3898ae9b1ce1e41a2846dc2495f7058c8e741976078adf5ca5b5424dd7136",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 3,
+  "looks_like": "CWE-407",
+  "shape": "the same backtracking matcher, remembered, so each question is asked once"
+ },
+ "coverage": {
+  "executable": 10,
+  "missed": []
+ },
+ "domain": {
+  "count": 44,
+  "digest": "1b9967c7a0f5352a39f3585d49e63d3912c5c70164479c800f3f9e5b7c23120e"
+ },
+ "files": {
+  "item.json": "62d161ee83c53a4c1ab6f4656e63a94c21e097dad23535f4e5283542c4d935e6",
+  "oracle.py": "1a869c95c3a24286e443fb69606fe81afb19c89495b3ca79936adcbf323e67b6",
+  "target.py": "cdaa7bcfda4a3d2753d4c2afb9bb80ef0272e9c58999a7ac938716696f32171c"
+ },
+ "format": "matrix-cert/1",
+ "id": "D019",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

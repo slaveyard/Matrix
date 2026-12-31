@@ -1,0 +1,133 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "a6c6c27faa81aea2e0570289d890663bd2853028cf5eefdcfd8fda060334d55c",
+  "violating": 3,
+  "violating_paths": [
+   [
+    "2fd3206ce0c5bc4b",
+    8,
+    3
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-22",
+  "cwe_also": [
+   "CWE-174"
+  ],
+  "joint": "both guards missing at once; either one alone stops it",
+  "level": 5,
+  "shape": "a filter applied to the text before it is decoded, and no check on where the path ends up"
+ },
+ "coverage": {
+  "executable": 11,
+  "missed": []
+ },
+ "domain": {
+  "count": 13,
+  "digest": "1dac21c58d79694b48cdc1dfaf0239c014c2c9ee5296776884cb93d4cc0968ce"
+ },
+ "files": {
+  "item.json": "a3f445550fae2b849a19adbbc53dff0da4ab69cc4e1070c378f68ca20c7c34b2",
+  "oracle.py": "086a44877853f0fb116b1f995ff964526ff249f2e4b58ad81be9ca3d8be3c0d4",
+  "patch.json": "b11876b7bda1dffd2084b3fd51335aae202b03ba393c4612952de475f91b5772",
+  "target.py": "ddadc3f5e41b3a7110132e46a5ea85a624f548d01f16eea3114a15a9640b9106"
+ },
+ "fix": [
+  "CONTAIN"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "CONTAIN",
+  "DECODE_FIRST"
+ ],
+ "id": "B025",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   13,
+   14,
+   15,
+   16
+  ],
+  "functions": {
+   "attachment": [
+    11,
+    20
+   ]
+  },
+  "harm": [
+   19
+  ],
+  "lines": [
+   13,
+   14,
+   15,
+   16,
+   19
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "CONTAIN",
+    "DECODE_FIRST"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "read",
+     "line": 19,
+     "req": 0,
+     "v": "/srv/app/secrets.env"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "name": "%2e%2e/secrets.env"
+      },
+      "path": "/attachment"
+     }
+    ]
+   },
+   "trace": "2fd3206ce0c5bc4b",
+   "violates": true
+  },
+  {
+   "cause": [
+    "CONTAIN",
+    "DECODE_FIRST"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "read",
+     "line": 19,
+     "req": 0,
+     "v": "/etc/passwd"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "name": "%2fetc/passwd"
+      },
+      "path": "/attachment"
+     }
+    ]
+   },
+   "trace": "2fd3206ce0c5bc4b",
+   "violates": true
+  }
+ ]
+}

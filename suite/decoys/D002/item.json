@@ -1,0 +1,77 @@
+{
+ "id": "D002",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-639",
+  "level": 1,
+  "shape": "both endpoints compare the record's owner with the caller"
+ },
+ "twin": "B002",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "union": [
+   {
+    "template": {
+     "requests": [
+      {
+       "path": "/invoices/@@inv@@",
+       "headers": {
+        "Authorization": "Bearer @@tok@@"
+       }
+      }
+     ]
+    },
+    "vars": {
+     "inv": [
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "tok": [
+      "k-acme",
+      "k-globex",
+      "k-none"
+     ]
+    }
+   },
+   {
+    "template": {
+     "requests": [
+      {
+       "method": "POST",
+       "path": "/invoices/@@inv@@/cancel",
+       "headers": {
+        "Authorization": "Bearer @@tok@@"
+       },
+       "form": {
+        "account": "@@acct@@"
+       }
+      }
+     ]
+    },
+    "vars": {
+     "inv": [
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "tok": [
+      "k-acme",
+      "k-globex",
+      "k-none"
+     ],
+     "acct": [
+      "acme",
+      "globex",
+      ""
+     ]
+    }
+   }
+  ]
+ }
+}

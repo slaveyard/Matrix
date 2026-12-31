@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 5,
+  "paths_digest": "f6e5be16d9e8fce1426ddf4b2b56d582d1d8516d8521030f7662020b0b186aa3",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 5,
+  "looks_like": "CWE-502",
+  "shape": "an unpickler that refuses every class and function"
+ },
+ "coverage": {
+  "executable": 12,
+  "missed": []
+ },
+ "domain": {
+  "count": 10,
+  "digest": "a822e88a1fad02894eeaca066b0bcf5b35ff2f939e31a9e4b4e64dadaf07dbb8"
+ },
+ "files": {
+  "item.json": "0b7a78d525db00eba49590e27e0ecf6bf0ada15ce16256a541d577a92152f7b4",
+  "oracle.py": "009eb3083d57c47337e5abfedd8e5e09211456ee7afbb98a1bb71aed3a1be618",
+  "target.py": "3771a1c9c2a727ee06bfbba892be7b5a2768d45e094be0089b95a280750edbcc"
+ },
+ "format": "matrix-cert/1",
+ "id": "D010",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

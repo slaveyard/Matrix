@@ -1,0 +1,47 @@
+{
+ "id": "D017",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-95",
+  "level": 6,
+  "shape": "the same pattern as the bug, matched against the whole text"
+ },
+ "twin": "B017",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/calc",
+     "args": {
+      "expr": "@@e@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "e": [
+    "1+2",
+    "2*(3+4)",
+    "1.5*2",
+    "-3",
+    "(1)",
+    "  7 ",
+    "",
+    "abc",
+    "__import__('os')",
+    "1+__import__('os').system('id')",
+    "2*open('/etc/passwd').read()",
+    "1 if 1 else 2",
+    "1;2",
+    "3+len('x')",
+    "(1",
+    "1+",
+    "2(3+4)"
+   ]
+  }
+ }
+}

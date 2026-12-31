@@ -1,0 +1,135 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "94c8399a0c5145cc49e7e2e9cf7a08bd8d35c694406225422cbef2dd7a06f756",
+  "violating": 9,
+  "violating_paths": [
+   [
+    "19484968cdd80d87",
+    20,
+    7
+   ],
+   [
+    "59eaa3dbcce49de7",
+    2,
+    2
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-89",
+  "level": 1,
+  "shape": "one placeholder used, the search text pasted into the same statement"
+ },
+ "coverage": {
+  "executable": 9,
+  "missed": []
+ },
+ "domain": {
+  "count": 33,
+  "digest": "e7e118b3cb903b0160ec93bad22495419221e942181d207a475f03d57645c885"
+ },
+ "files": {
+  "item.json": "0e2f9aaa4fbceadf71295433e09a325334920e5449a1d4f759e037c4a81dac8d",
+  "oracle.py": "ba2c7f581a615fc497a3b0669398982a70a5936626030e9d6c67451ba58dc3e9",
+  "patch.json": "5485a7a06b685e86393b9f32c0042316ba84d1b1e9d0e25b6db4a141301722b9",
+  "target.py": "07aba4809e2db313081ada18aedb14b98d8ebf6ff8cd0bc72ff921b9fe005e0a"
+ },
+ "fix": [
+  "PARAM"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "PARAM"
+ ],
+ "id": "B003",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   17,
+   18
+  ],
+  "functions": {
+   "people": [
+    11,
+    20
+   ]
+  },
+  "harm": [
+   20
+  ],
+  "lines": [
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "PARAM"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 20,
+     "req": 0,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "q": "%' OR 1=1 --"
+      },
+      "headers": {
+       "Authorization": "k-ana"
+      },
+      "path": "/people"
+     }
+    ]
+   },
+   "trace": "19484968cdd80d87",
+   "violates": true
+  },
+  {
+   "cause": [
+    "PARAM"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 20,
+     "req": 0,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "q": "' UNION SELECT secret, 1 FROM vault --"
+      },
+      "headers": {
+       "Authorization": "k-bo"
+      },
+      "path": "/people"
+     }
+    ]
+   },
+   "trace": "19484968cdd80d87",
+   "violates": true
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"hunks": [{"id": "AS_DATES", "find": "    if link[\"expires\"] < f\"{today.year}-{today.month}-{today.day}\":", "replace": "    if datetime.date(*map(int, link[\"expires\"].split(\"-\"))) < today:"}], "fix": ["AS_DATES"]}

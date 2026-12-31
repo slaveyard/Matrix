@@ -1,0 +1,5 @@
+{"hunks": [
+  {"id": "OWNER", "find": "    if doc is None:\n        abort(404)\n",
+   "replace": "    if doc is None or doc[\"owner\"] != user:\n        abort(404)\n"}
+ ],
+ "fix": ["OWNER"]}

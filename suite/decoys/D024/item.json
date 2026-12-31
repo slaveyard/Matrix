@@ -1,0 +1,36 @@
+{
+ "id": "D024",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-613",
+  "level": 6,
+  "shape": "dates compared as text, but zero-padded, so text order is date order"
+ },
+ "twin": "B024",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "clock": 1768003200.0
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/s/@@c@@"
+    }
+   ]
+  },
+  "vars": {
+   "c": [
+    "L-q3",
+    "L-old",
+    "L-new",
+    "L-today",
+    "L-feb",
+    "L-none"
+   ]
+  }
+ }
+}

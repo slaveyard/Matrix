@@ -1,0 +1,104 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 4,
+  "fixed_violating": 0,
+  "paths_digest": "17cf527155aca0c5393bf62c9609742f0da74f255b1c8ede4235a8434975d4de",
+  "violating": 1,
+  "violating_paths": [
+   [
+    "027936b1a4a5a839",
+    2,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-352",
+  "level": 2,
+  "shape": "the request token is checked when present and waved through when missing"
+ },
+ "coverage": {
+  "executable": 17,
+  "missed": []
+ },
+ "domain": {
+  "count": 24,
+  "digest": "6e2b6e3d9824ab91ec770576e011ec950418ab83d685b6b7402115632575b611"
+ },
+ "files": {
+  "item.json": "588d398453bc8911bdd43e4a4579b70a81d3ea2086236adb22e9fe45069fdba9",
+  "oracle.py": "c945ab985beee13f7b01b7927b344bb097d34db418b876800d177c2aa189dcf6",
+  "patch.json": "5acfc44fd2d0f818b3af746542c2211e24e67359735842259bc02e15cecf93ec",
+  "target.py": "76d88f89dc9d8a18cba48bbf12aabb9c9676d12bcb0ae84abd6a4f28da3d2389"
+ },
+ "fix": [
+  "REQUIRE"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "REQUIRE"
+ ],
+ "id": "B022",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   18
+  ],
+  "functions": {
+   "transfer": [
+    12,
+    25
+   ]
+  },
+  "harm": [
+   24
+  ],
+  "lines": [
+   18,
+   24
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "REQUIRE"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "log",
+     "line": 24,
+     "req": 0,
+     "v": {
+      "level": "INFO",
+      "msg": "transfer ana -> bob: 10"
+     }
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "cookies": {
+       "sid": "s-ana"
+      },
+      "form": {
+       "amount": "10",
+       "to": "bob"
+      },
+      "headers": {
+       "Origin": "https://evil.example"
+      },
+      "method": "POST",
+      "path": "/transfer"
+     }
+    ]
+   },
+   "trace": "027936b1a4a5a839",
+   "violates": true
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"hunks": [{"id": "ROTATE", "find": "    sid = request.cookies.get(\"sid\") or secrets.token_hex(16)\n", "replace": "    sid = secrets.token_hex(16)\n"}], "fix": ["ROTATE"]}

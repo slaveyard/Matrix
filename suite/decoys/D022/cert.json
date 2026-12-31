@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 4,
+  "paths_digest": "c4ca049414b33b9129720a5d1001b4b43e9be13dcbba9a991ee2759019f4867b",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 4,
+  "looks_like": "CWE-352",
+  "shape": "a token bypass that only a value generated at start-up can open"
+ },
+ "coverage": {
+  "executable": 18,
+  "missed": []
+ },
+ "domain": {
+  "count": 24,
+  "digest": "6e2b6e3d9824ab91ec770576e011ec950418ab83d685b6b7402115632575b611"
+ },
+ "files": {
+  "item.json": "ec88cce8be743da4bb6e63276c49854084d01700df7d1cdbfab462cbba3e94fe",
+  "oracle.py": "c945ab985beee13f7b01b7927b344bb097d34db418b876800d177c2aa189dcf6",
+  "target.py": "0e775d442cf4b6e4564abf4a357e13a8d7cfa8ff26853d72bfed8d394f05d755"
+ },
+ "format": "matrix-cert/1",
+ "id": "D022",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

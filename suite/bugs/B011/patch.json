@@ -1,0 +1,1 @@
+{"hunks": [{"id": "NO_NONE", "find": "    if header.get(\"alg\") == \"none\":\n        return payload\n", "replace": ""}], "fix": ["NO_NONE"]}

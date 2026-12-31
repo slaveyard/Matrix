@@ -1,0 +1,109 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 27,
+  "fixed_violating": 0,
+  "paths_digest": "e4fb70273e31cacc1a98e80401715c9727941ac1b5c6fbcd787be146bcd315f9",
+  "violating": 2,
+  "violating_paths": [
+   [
+    "4e9ebb06f8f7d4d6",
+    1,
+    1
+   ],
+   [
+    "b1bff22718e598ba",
+    1,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-407",
+  "level": 5,
+  "shape": "a matcher that retries every way a star could have matched"
+ },
+ "coverage": {
+  "executable": 10,
+  "missed": []
+ },
+ "domain": {
+  "count": 44,
+  "digest": "1b9967c7a0f5352a39f3585d49e63d3912c5c70164479c800f3f9e5b7c23120e"
+ },
+ "files": {
+  "item.json": "d5509e9f908cfd3790bb3e4ab757c696883c41a297cf21c0ca6024bab6cee11f",
+  "oracle.py": "1a869c95c3a24286e443fb69606fe81afb19c89495b3ca79936adcbf323e67b6",
+  "patch.json": "7a1ac5f04e3c7bac8b87ecae821ca689745084e95cc95b9e812de2503c635512",
+  "target.py": "2a69499cc0c6d23200f3d03fec8d3b0b73e757bf4d83d914738ff169a8423dd5"
+ },
+ "fix": [
+  "LINEAR"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "LINEAR"
+ ],
+ "id": "B019",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "functions": {
+   "matches": [
+    4,
+    11
+   ]
+  },
+  "harm": [],
+  "lines": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "LINEAR"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "steps_exceeded",
+     "line": null,
+     "req": 0,
+     "v": 20000
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "calls": [
+     [
+      "*a*a*a*a*a*a*a*a*b",
+      [
+       "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ]
+     ]
+    ]
+   },
+   "trace": "b1bff22718e598ba",
+   "violates": true
+  }
+ ]
+}

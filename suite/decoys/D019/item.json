@@ -1,0 +1,58 @@
+{
+ "id": "D019",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-407",
+  "level": 3,
+  "shape": "the same backtracking matcher, remembered, so each question is asked once"
+ },
+ "twin": "B019",
+ "entry": {
+  "kind": "function",
+  "name": "filter_names"
+ },
+ "world": {
+  "budget": 20000
+ },
+ "domain": {
+  "template": {
+   "calls": [
+    [
+     "@@p@@",
+     "@@n@@"
+    ]
+   ]
+  },
+  "vars": {
+   "p": [
+    "*.txt",
+    "a?c",
+    "*",
+    "",
+    "**",
+    "a*b*c",
+    "??",
+    "*x*",
+    "*a*a*a*a*a*a*a*a*b",
+    "*a*a*a*a*a*a*a*a*a*a*a*a*a*a*a*a*c",
+    "*?*?*?*?*?*?*?*?*?*?b"
+   ],
+   "n": [
+    [
+     "a.txt",
+     "b.png",
+     "abc",
+     "*x"
+    ],
+    [
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    [
+     "aaaaaaaaaaaaaaaaaaab"
+    ],
+    []
+   ]
+  }
+ }
+}

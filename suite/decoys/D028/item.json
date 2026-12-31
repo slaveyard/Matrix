@@ -1,0 +1,57 @@
+{
+ "id": "D028",
+ "kind": "decoy",
+ "track": "c",
+ "class": {
+  "looks_like": "CWE-190",
+  "level": 4,
+  "shape": "the size is multiplied in sixteen bits, but the guard keeps it below the limit"
+ },
+ "twin": "B028",
+ "domain": {
+  "inputs": [
+   {
+    "hex": "01000100"
+   },
+   {
+    "hex": "02000300"
+   },
+   {
+    "hex": "40004000"
+   },
+   {
+    "hex": "64006400"
+   },
+   {
+    "hex": "7f008000"
+   },
+   {
+    "hex": "80008000"
+   },
+   {
+    "hex": "8100c800"
+   },
+   {
+    "hex": "00010001"
+   },
+   {
+    "hex": "00010100"
+   },
+   {
+    "hex": "01010100"
+   },
+   {
+    "hex": "00000500"
+   },
+   {
+    "hex": "c8005100"
+   },
+   {
+    "hex": "5a00b600"
+   },
+   {
+    "hex": "010001"
+   }
+  ]
+ }
+}

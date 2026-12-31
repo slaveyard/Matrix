@@ -1,0 +1,5 @@
+{"hunks": [
+  {"id": "NO_SHELL", "find": "subprocess.run(f\"ping -c 1 {host}\", shell=True, capture_output=True, text=True)",
+   "replace": "subprocess.run([\"ping\", \"-c\", \"1\", host], capture_output=True, text=True)"}
+ ],
+ "fix": ["NO_SHELL"]}

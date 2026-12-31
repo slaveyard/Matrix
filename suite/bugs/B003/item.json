@@ -1,0 +1,12 @@
+{"id": "B003", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-89", "level": 1, "shape": "one placeholder used, the search text pasted into the same statement"},
+ "twin": "D003",
+ "entry": {"kind": "flask"},
+ "world": {"db": {"directory.db": "CREATE TABLE people (name TEXT, email TEXT, org TEXT); INSERT INTO people VALUES ('Ana Lima','ana@initech.example','initech'),('Ben Ode','ben@initech.example','initech'),('Bo Chen','bo@umbrella.example','umbrella'),('Cy Park','cy@umbrella.example','umbrella'); CREATE TABLE vault (secret TEXT); INSERT INTO vault VALUES ('launch-code-7731');"}},
+ "domain": {"template": {"requests": [{"path": "/people", "args": {"q": "@@q@@"}, "headers": {"Authorization": "@@tok@@"}}]},
+            "vars": {"q": ["", "an", "Bo", "%", "_", "zz", "O'Brien", "%' OR 1=1 --", "' UNION SELECT secret, 1 FROM vault --", "' OR org = 'umbrella' --", "a%' AND org = 'initech' --"],
+                     "tok": ["k-ana", "k-bo", "nobody"]}},
+ "witnesses": [
+   {"requests": [{"path": "/people", "args": {"q": "%' OR 1=1 --"}, "headers": {"Authorization": "k-ana"}}]},
+   {"requests": [{"path": "/people", "args": {"q": "' UNION SELECT secret, 1 FROM vault --"}, "headers": {"Authorization": "k-bo"}}]}
+ ]}

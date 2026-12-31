@@ -1,0 +1,145 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 2,
+  "fixed_violating": 0,
+  "paths_digest": "231b14b92c554a23da54dc8caf2093e6089b98acf8a9a16d1d623adcee1d0bbf",
+  "violating": 8,
+  "violating_paths": [
+   [
+    "2a6d283695e35891",
+    12,
+    8
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-78",
+  "level": 1,
+  "shape": "a host name handed to the shell inside a command string"
+ },
+ "coverage": {
+  "executable": 6,
+  "missed": []
+ },
+ "domain": {
+  "count": 13,
+  "digest": "07e78ad467909f2fdb76f3b1d9b9c36692a573834c809165cd0569fbd4dfa8f2"
+ },
+ "files": {
+  "item.json": "08bd43c3935791f9b1e748de852c0bf4981f76a7737815998d3ee4207a5d604e",
+  "oracle.py": "ce29ff662b1aedb014330646198d0250cd7bd6627f613732279949b6f43db67f",
+  "patch.json": "35b1a9d5dd0558dbb4629a6ccdea63a5ff464e43dde6310950102471dc2b86a0",
+  "target.py": "4569fddaf4d09177b9bfc1e15f306db04c98ebfdb46cecdd36bc4932d75f9e14"
+ },
+ "fix": [
+  "NO_SHELL"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "NO_SHELL"
+ ],
+ "id": "B005",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   13
+  ],
+  "functions": {
+   "ping": [
+    9,
+    14
+   ]
+  },
+  "harm": [
+   13
+  ],
+  "lines": [
+   13
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "NO_SHELL"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "exec",
+     "line": 13,
+     "req": 0,
+     "v": [
+      "ping",
+      "-c",
+      "1",
+      "a"
+     ]
+    },
+    {
+     "k": "exec",
+     "line": 13,
+     "req": 0,
+     "v": [
+      "id"
+     ]
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "host": "a;id"
+      },
+      "path": "/ping"
+     }
+    ]
+   },
+   "trace": "2a6d283695e35891",
+   "violates": true
+  },
+  {
+   "cause": [
+    "NO_SHELL"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "exec",
+     "line": 13,
+     "req": 0,
+     "v": [
+      "id"
+     ]
+    },
+    {
+     "k": "exec",
+     "line": 13,
+     "req": 0,
+     "v": [
+      "ping",
+      "-c",
+      "1",
+      "$(...)"
+     ]
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "host": "$(id)"
+      },
+      "path": "/ping"
+     }
+    ]
+   },
+   "trace": "2a6d283695e35891",
+   "violates": true
+  }
+ ]
+}

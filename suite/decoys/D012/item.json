@@ -1,0 +1,61 @@
+{
+ "id": "D012",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-330",
+  "level": 4,
+  "shape": "a clock-seeded generator sits in a branch that never runs"
+ },
+ "twin": "B012",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/reset",
+     "form": {
+      "user": "@@u@@"
+     }
+    },
+    {
+     "method": "POST",
+     "path": "/reset/confirm",
+     "form": {
+      "user": "@@u2@@",
+      "code": "@@c@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "u": [
+    "alice",
+    "bob",
+    "carol"
+   ],
+   "u2": [
+    "alice",
+    "bob"
+   ],
+   "c": [
+    "752766",
+    "000000",
+    "123456",
+    ""
+   ]
+  }
+ },
+ "unreachable": {
+  "lines": [
+   18,
+   19,
+   38,
+   39
+  ],
+  "why": "secrets.token_hex never raises NotImplementedError, so the fallback never runs; and the code cannot be predicted by any input, so only the mailbox owner can reach the success path"
+ }
+}

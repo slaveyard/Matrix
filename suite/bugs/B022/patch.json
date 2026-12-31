@@ -1,0 +1,1 @@
+{"hunks": [{"id": "REQUIRE", "find": "    if token is not None and token != FORM_TOKENS[sid]:", "replace": "    if token != FORM_TOKENS[sid]:"}], "fix": ["REQUIRE"]}

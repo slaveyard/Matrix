@@ -1,0 +1,8 @@
+{"id": "B019", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-407", "level": 5, "shape": "a matcher that retries every way a star could have matched"},
+ "twin": "D019", "entry": {"kind": "function", "name": "filter_names"},
+ "world": {"budget": 20000},
+ "domain": {"template": {"calls": [["@@p@@", "@@n@@"]]},
+            "vars": {"p": ["*.txt", "a?c", "*", "", "**", "a*b*c", "??", "*x*", "*a*a*a*a*a*a*a*a*b", "*a*a*a*a*a*a*a*a*a*a*a*a*a*a*a*a*c", "*?*?*?*?*?*?*?*?*?*?b"],
+                     "n": [["a.txt", "b.png", "abc", "*x"], ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], ["aaaaaaaaaaaaaaaaaaab"], []]}},
+ "witnesses": [{"calls": [["*a*a*a*a*a*a*a*a*b", ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]]]}]}

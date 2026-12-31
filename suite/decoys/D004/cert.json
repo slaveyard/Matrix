@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 4,
+  "paths_digest": "88c39c4bf030027d6c505270c43b3d7c842af07807c6c3ecf0ecbb2d7428eec7",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 1,
+  "looks_like": "CWE-89",
+  "shape": "the stored handle goes back into SQL only as a bound parameter"
+ },
+ "coverage": {
+  "executable": 18,
+  "missed": []
+ },
+ "domain": {
+  "count": 20,
+  "digest": "6cdc4438efae33f84d3a01b3630e314e0029505cdaa9342e7bb371ad86355978"
+ },
+ "files": {
+  "item.json": "b86a55fcebe182b080f3fb429920bd24acaafb89c71ae3ff1d5f7c285170e14c",
+  "oracle.py": "194e19dcced41d82e1875f36c89bb7cad75076e3f078dca4670ea73f165c34cf",
+  "target.py": "68b1a6107d5f7287d48acebd0930c9f3d7fd5a66fea21672dc650de2446b50c7"
+ },
+ "format": "matrix-cert/1",
+ "id": "D004",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

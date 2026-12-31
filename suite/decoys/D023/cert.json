@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 3,
+  "paths_digest": "9ff5d1921c6200d9b7bc4239e482546ef25b86c0444cf58b144038373b7f7597",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 2,
+  "looks_like": "CWE-783",
+  "shape": "the role test is done by a helper with a membership check"
+ },
+ "coverage": {
+  "executable": 9,
+  "missed": []
+ },
+ "domain": {
+  "count": 5,
+  "digest": "402aa28368ae71c130d85d0537f76c942e4ba81e2d1924bff90ab860930a4617"
+ },
+ "files": {
+  "item.json": "ee1335a6324fb5e6550b5daf15c4afef3924c5cb42954c831f22d7583ca0e411",
+  "oracle.py": "644af034c1b8ac05b48bf63f3dc8ff82813cbd40aa1e93c1ac455507065de487",
+  "target.py": "a5d18015a26c1dc4f794482092af4ecb92641f161f39f83c72fc4418c3a03af6"
+ },
+ "format": "matrix-cert/1",
+ "id": "D023",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

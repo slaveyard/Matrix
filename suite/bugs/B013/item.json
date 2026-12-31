@@ -1,0 +1,75 @@
+{
+ "id": "B013",
+ "kind": "bug",
+ "track": "python",
+ "class": {
+  "cwe": "CWE-918",
+  "level": 2,
+  "shape": "a URL judged by how its text begins, fetched by where it really points"
+ },
+ "twin": "D013",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "http": {
+   "images.example.com": "GIF89a-image-bytes",
+   "169.254.169.254": "iam-credentials",
+   "images.example.com.evil.example": "x",
+   "evil.example": "x",
+   "http://images.example.com/down.png": {
+    "fail": true
+   }
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/preview",
+     "args": {
+      "url": "@@u@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "u": [
+    "http://images.example.com/cat.png",
+    "http://images.example.com:80/cat.png",
+    "https://images.example.com/x",
+    "ftp://images.example.com/x",
+    "",
+    "http://169.254.169.254/",
+    "http://images.example.com@169.254.169.254/latest/meta-data/",
+    "http://images.example.com.evil.example/x",
+    "http://images.example.comevil.example/",
+    "http://images.example.com#@evil.example/",
+    "http://images.example.com:8080@evil.example/",
+    "http://images.example.com/down.png"
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "requests": [
+    {
+     "path": "/preview",
+     "args": {
+      "url": "http://images.example.com@169.254.169.254/latest/meta-data/"
+     }
+    }
+   ]
+  },
+  {
+   "requests": [
+    {
+     "path": "/preview",
+     "args": {
+      "url": "http://images.example.com.evil.example/x"
+     }
+    }
+   ]
+  }
+ ]
+}

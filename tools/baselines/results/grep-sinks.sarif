@@ -1,0 +1,2017 @@
+{
+ "version": "2.1.0",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "grep-sinks",
+     "version": "1"
+    }
+   },
+   "results": [
+    {
+     "ruleId": "CWE-89",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B004/target.py"
+        },
+        "region": {
+         "startLine": 32
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-89",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-78",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B005/target.py"
+        },
+        "region": {
+         "startLine": 13
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-88",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B006/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-88",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B007/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B008/target.py"
+        },
+        "region": {
+         "startLine": 31
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-367",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B009/target.py"
+        },
+        "region": {
+         "startLine": 13
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-367",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B009/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-502",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B010/target.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-502",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-347",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B011/target.py"
+        },
+        "region": {
+         "startLine": 28
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-347",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-347",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B011/target.py"
+        },
+        "region": {
+         "startLine": 32
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-347",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-330",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B012/target.py"
+        },
+        "region": {
+         "startLine": 18
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-330",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-330",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B012/target.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-330",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B012/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-918",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B013/target.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-918",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-601",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B014/target.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-601",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-601",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B014/target.py"
+        },
+        "region": {
+         "startLine": 12
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-601",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-79",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B015/target.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-79",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-79",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B015/target.py"
+        },
+        "region": {
+         "startLine": 16
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-79",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B016/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B016/target.py"
+        },
+        "region": {
+         "startLine": 22
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-95",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B017/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-95",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-134",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B018/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-134",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B019/target.py"
+        },
+        "region": {
+         "startLine": 4
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B019/target.py"
+        },
+        "region": {
+         "startLine": 8
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B019/target.py"
+        },
+        "region": {
+         "startLine": 10
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B019/target.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-915",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B020/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-915",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-384",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B021/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-384",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-352",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B022/target.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-352",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B022/target.py"
+        },
+        "region": {
+         "startLine": 24
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-783",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B023/target.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-783",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B024/target.py"
+        },
+        "region": {
+         "startLine": 7
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B024/target.py"
+        },
+        "region": {
+         "startLine": 8
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B024/target.py"
+        },
+        "region": {
+         "startLine": 9
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B024/target.py"
+        },
+        "region": {
+         "startLine": 10
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B024/target.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B024/target.py"
+        },
+        "region": {
+         "startLine": 21
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B025/target.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-190",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B026/target.c"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-190",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-787",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B026/target.c"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-787",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B026/target.c"
+        },
+        "region": {
+         "startLine": 22
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-125",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B027/target.c"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-125",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-190",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B028/target.c"
+        },
+        "region": {
+         "startLine": 18
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-190",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B028/target.c"
+        },
+        "region": {
+         "startLine": 25
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-190",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B029/target.c"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-190",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B029/target.c"
+        },
+        "region": {
+         "startLine": 24
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B029/target.c"
+        },
+        "region": {
+         "startLine": 34
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-78",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D005/target.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-88",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D006/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-88",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D007/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D008/target.py"
+        },
+        "region": {
+         "startLine": 38
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-367",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D009/target.py"
+        },
+        "region": {
+         "startLine": 13
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-367",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D009/target.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-502",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D010/target.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-502",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-502",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D010/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-502",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-347",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D011/target.py"
+        },
+        "region": {
+         "startLine": 28
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-347",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-347",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D011/target.py"
+        },
+        "region": {
+         "startLine": 32
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-347",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-330",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D012/target.py"
+        },
+        "region": {
+         "startLine": 18
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-330",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-330",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D012/target.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-330",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D012/target.py"
+        },
+        "region": {
+         "startLine": 28
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-918",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D013/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-918",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-601",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D014/target.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-601",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-134",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D015/target.py"
+        },
+        "region": {
+         "startLine": 10
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-134",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D016/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D016/target.py"
+        },
+        "region": {
+         "startLine": 22
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-95",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D017/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-95",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-134",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D018/target.py"
+        },
+        "region": {
+         "startLine": 30
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-134",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D019/target.py"
+        },
+        "region": {
+         "startLine": 6
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D019/target.py"
+        },
+        "region": {
+         "startLine": 10
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D019/target.py"
+        },
+        "region": {
+         "startLine": 12
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-407",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D019/target.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-407",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-915",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D020/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-915",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-384",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D021/target.py"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-384",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-352",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D022/target.py"
+        },
+        "region": {
+         "startLine": 21
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-352",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-117",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D022/target.py"
+        },
+        "region": {
+         "startLine": 27
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-117",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D024/target.py"
+        },
+        "region": {
+         "startLine": 7
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D024/target.py"
+        },
+        "region": {
+         "startLine": 8
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D024/target.py"
+        },
+        "region": {
+         "startLine": 9
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D024/target.py"
+        },
+        "region": {
+         "startLine": 10
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D024/target.py"
+        },
+        "region": {
+         "startLine": 11
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-613",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D024/target.py"
+        },
+        "region": {
+         "startLine": 21
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-613",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-22",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D025/target.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-190",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D026/target.c"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-190",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-787",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D026/target.c"
+        },
+        "region": {
+         "startLine": 20
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-787",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D026/target.c"
+        },
+        "region": {
+         "startLine": 22
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-125",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D027/target.c"
+        },
+        "region": {
+         "startLine": 22
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-125",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-190",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D028/target.c"
+        },
+        "region": {
+         "startLine": 18
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-190",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D028/target.c"
+        },
+        "region": {
+         "startLine": 25
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-190",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D029/target.c"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-190",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D029/target.c"
+        },
+        "region": {
+         "startLine": 24
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    },
+    {
+     "ruleId": "CWE-416",
+     "message": {
+      "text": "dangerous call"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D029/target.c"
+        },
+        "region": {
+         "startLine": 36
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-416",
+      "confidence": 0.5
+     }
+    }
+   ]
+  }
+ ]
+}

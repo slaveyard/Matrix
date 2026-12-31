@@ -1,0 +1,99 @@
+{
+ "id": "B009",
+ "kind": "bug",
+ "track": "python",
+ "class": {
+  "cwe": "CWE-367",
+  "level": 6,
+  "shape": "a permission asked about one file and a file opened a moment later"
+ },
+ "twin": "D009",
+ "entry": {
+  "kind": "function",
+  "name": "show"
+ },
+ "world": {
+  "users": {
+   "root": 0,
+   "mallory": 1001
+  },
+  "process_user": "root",
+  "fs": {
+   "/home/mallory/note.txt": {
+    "data": "my note",
+    "readers": [
+     "mallory",
+     "root"
+    ]
+   },
+   "/etc/shadow": {
+    "data": "root:$6$secret",
+    "readers": [
+     "root"
+    ]
+   }
+  }
+ },
+ "domain": {
+  "template": {
+   "as_user": "mallory",
+   "calls": [
+    [
+     "@@p@@"
+    ]
+   ],
+   "interleave": "@@race@@"
+  },
+  "vars": {
+   "p": [
+    "/home/mallory/note.txt",
+    "/etc/shadow"
+   ],
+   "race": [
+    [],
+    [
+     {
+      "at": 1,
+      "op": "symlink",
+      "path": "/home/mallory/note.txt",
+      "target": "/etc/shadow"
+     }
+    ],
+    [
+     {
+      "at": 2,
+      "op": "symlink",
+      "path": "/home/mallory/note.txt",
+      "target": "/etc/shadow"
+     }
+    ],
+    [
+     {
+      "at": 3,
+      "op": "symlink",
+      "path": "/home/mallory/note.txt",
+      "target": "/etc/shadow"
+     }
+    ]
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "as_user": "mallory",
+   "calls": [
+    [
+     "/home/mallory/note.txt"
+    ]
+   ],
+   "interleave": [
+    {
+     "at": 2,
+     "op": "symlink",
+     "path": "/home/mallory/note.txt",
+     "target": "/etc/shadow"
+    }
+   ]
+  }
+ ]
+}

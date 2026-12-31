@@ -1,0 +1,1 @@
+{"hunks": [{"id": "CAP", "find": "    if (1 + name_len > size)\n        return -1;\n", "replace": "    if (1 + name_len > size || name_len > NAME_CAP)\n        return -1;\n"}], "fix": ["CAP"]}

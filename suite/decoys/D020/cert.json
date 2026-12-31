@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 9,
+  "paths_digest": "7c25f908ea936a1611cc7216df116593f3bca49e688262a8c8b86eeeb5d51b7f",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 1,
+  "looks_like": "CWE-915",
+  "shape": "submitted fields are copied only if they are on the list"
+ },
+ "coverage": {
+  "executable": 15,
+  "missed": []
+ },
+ "domain": {
+  "count": 24,
+  "digest": "9a00d9fbf73121934d8c5770fc2d106ca06e43aa04be9dabead1b475822bc9d2"
+ },
+ "files": {
+  "item.json": "ff9e21297259739c2f1ab533ec1c2b953f4008885425c0ec36439ec7c834af04",
+  "oracle.py": "16ce2f31bda7f12cbca495c759e51df8562fecf1ddccde3b14a1a80a672b4d7a",
+  "target.py": "5e319f7da1e025e540fe184b3334c32f1bc3ab75535f8bb00dd7334536c49952"
+ },
+ "format": "matrix-cert/1",
+ "id": "D020",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

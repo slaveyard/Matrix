@@ -1,0 +1,45 @@
+{
+ "id": "D014",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-601",
+  "level": 3,
+  "shape": "the destination is looked up in a fixed table"
+ },
+ "twin": "B014",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/continue",
+     "args": {
+      "next": "@@n@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "n": [
+    "/",
+    "/home",
+    "/a?b=1",
+    "https://example.com/account",
+    "http://example.com/x",
+    "https://shop.example.com/cart",
+    "settings",
+    "https://evil.example/?example.com",
+    "//evil.example",
+    "/\\evil.example",
+    "/\t/evil.example",
+    "https:evil.example/example.com",
+    "https://example.com.evil.example/",
+    "https://example.com@evil.example/",
+    "javascript:alert(1)//example.com"
+   ]
+  }
+ }
+}

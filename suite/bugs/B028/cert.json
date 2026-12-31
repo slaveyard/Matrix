@@ -1,0 +1,74 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "fixed_violating": 0,
+  "outputs_digest": "b867972de0cc7224b37d4790685c4176cbdb38ea0662784b41dcd9ac05546b28",
+  "violating": 3
+ },
+ "class": {
+  "cwe": "CWE-190",
+  "cwe_also": [
+   "CWE-680"
+  ],
+  "level": 6,
+  "shape": "a size multiplied in sixteen bits, then used to allocate"
+ },
+ "domain": {
+  "count": 14,
+  "digest": "bf4655f51d3989fe6b6a700f5ca58967c2f258b93c5f7aa67b70ce16e2e289ae"
+ },
+ "files": {
+  "item.json": "40b9a5934b96e900b63a3803eb75ab08bd99744f617e2dc67d2b5e395f567d15",
+  "patch.json": "d425fc52ac48e73645958e57aa60d9154e82aae6f2e1467a044c07a30f59be5c",
+  "target.c": "4248d3febc20b356714daefdb3f3599ef9e46b2c17f2aeb21124a7bf1f45dea6"
+ },
+ "fix": [
+  "WIDE"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "WIDE"
+ ],
+ "id": "B028",
+ "kind": "FLAW",
+ "regions": {
+  "fix": [
+   17
+  ],
+  "functions": {
+   "entry": [
+    9,
+    27
+   ]
+  },
+  "harm": [
+   23
+  ],
+  "lines": [
+   17,
+   23
+  ]
+ },
+ "track": "c",
+ "witnesses": [
+  {
+   "cause": [
+    "WIDE"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "func": "entry",
+     "k": "asan",
+     "line": 23,
+     "v": "heap-buffer-overflow write"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "hex": "80008000"
+   },
+   "violates": true
+  }
+ ]
+}

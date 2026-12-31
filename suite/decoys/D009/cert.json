@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 4,
+  "paths_digest": "679f8aa7451862173453351ae543daa6d4047b9b416ccc970a335237bcdbeb2f",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 5,
+  "looks_like": "CWE-367",
+  "shape": "access() is still asked, but the file is opened as the asking user"
+ },
+ "coverage": {
+  "executable": 10,
+  "missed": []
+ },
+ "domain": {
+  "count": 9,
+  "digest": "bd56309cc5337bf7672b33d14ad74f4b670e082695c75923d30e3e938e47d9a4"
+ },
+ "files": {
+  "item.json": "5d525f0be509e2a9896611c2121b799605308a9f192dc1af6a6878a64487a723",
+  "oracle.py": "c64bcde66a08d5550e2326b957b6ef6743f0fdcd1c891acd3ac1ec0b55c0b0ea",
+  "target.py": "47fb81a0a01216c4c87a79c0ee2170eeb439cbbacbe077531e69c4b8c6ceda7b"
+ },
+ "format": "matrix-cert/1",
+ "id": "D009",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

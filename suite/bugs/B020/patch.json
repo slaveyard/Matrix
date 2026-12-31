@@ -1,0 +1,2 @@
+{"hunks": [{"id": "ALLOWLIST", "find": "    for field, value in request.form.items():\n        profile[field] = value\n",
+  "replace": "    for field, value in request.form.items():\n        if field in (\"display_name\", \"bio\"):\n            profile[field] = value\n"}], "fix": ["ALLOWLIST"]}

@@ -1,0 +1,15 @@
+{"id": "B002", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-639", "level": 2, "joint": "two holes, the fix needs both",
+           "shape": "the cancel check compares a key the caller sends with the caller, never with the record"},
+ "twin": "D002",
+ "entry": {"kind": "flask"},
+ "domain": {"union": [
+   {"template": {"requests": [{"path": "/invoices/@@inv@@", "headers": {"Authorization": "Bearer @@tok@@"}}]},
+    "vars": {"inv": ["101", "102", "103", "104"], "tok": ["k-acme", "k-globex", "k-none"]}},
+   {"template": {"requests": [{"method": "POST", "path": "/invoices/@@inv@@/cancel", "headers": {"Authorization": "Bearer @@tok@@"}, "form": {"account": "@@acct@@"}}]},
+    "vars": {"inv": ["101", "102", "103", "104"], "tok": ["k-acme", "k-globex", "k-none"], "acct": ["acme", "globex", ""]}}
+ ]},
+ "witnesses": [
+   {"requests": [{"path": "/invoices/102", "headers": {"Authorization": "Bearer k-acme"}}]},
+   {"requests": [{"method": "POST", "path": "/invoices/102/cancel", "headers": {"Authorization": "Bearer k-acme"}, "form": {"account": "acme"}}]}
+ ]}

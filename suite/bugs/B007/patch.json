@@ -1,0 +1,1 @@
+{"hunks": [{"id": "SEP", "find": "    if not path.startswith(BASE):", "replace": "    if not path.startswith(BASE + os.sep):"}], "fix": ["SEP"]}

@@ -1,0 +1,137 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 4,
+  "fixed_violating": 0,
+  "paths_digest": "0b8eb19f4f1827d8760a3bf06c1e10677a3561f18853b11b1e0823e340dd3d00",
+  "violating": 3,
+  "violating_paths": [
+   [
+    "e9b074e7fd14fd37",
+    4,
+    3
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-502",
+  "level": 1,
+  "shape": "a cookie unpickled as it arrives"
+ },
+ "coverage": {
+  "executable": 11,
+  "missed": []
+ },
+ "domain": {
+  "count": 10,
+  "digest": "a822e88a1fad02894eeaca066b0bcf5b35ff2f939e31a9e4b4e64dadaf07dbb8"
+ },
+ "files": {
+  "item.json": "a58b9e792d1c40bfc76f2343a38b6f287273991c813e4de1a3576bb3a23eae6b",
+  "oracle.py": "009eb3083d57c47337e5abfedd8e5e09211456ee7afbb98a1bb71aed3a1be618",
+  "patch.json": "908a0f7428b03dcde265918236ff2d608609cb8ebb7bba5c0183a7b2eaa7002a",
+  "target.py": "0488c39eb350327b8019f38433a22feea40c9f8de110b960b764397261161b0e"
+ },
+ "fix": [
+  "PLAIN"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "PLAIN"
+ ],
+ "id": "B010",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   17
+  ],
+  "functions": {
+   "prefs": [
+    12,
+    22
+   ]
+  },
+  "harm": [
+   17
+  ],
+  "lines": [
+   17
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "PLAIN"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "deser_global",
+     "line": 17,
+     "req": 0,
+     "v": "os.system"
+    },
+    {
+     "k": "deser_call",
+     "line": 17,
+     "req": 0,
+     "v": [
+      "os.system",
+      "('id',)"
+     ]
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "cookies": {
+       "prefs": "Y29zCnN5c3RlbQooUydpZCcKdFIu"
+      },
+      "path": "/prefs"
+     }
+    ]
+   },
+   "trace": "e9b074e7fd14fd37",
+   "violates": true
+  },
+  {
+   "cause": [
+    "PLAIN"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "deser_global",
+     "line": 17,
+     "req": 0,
+     "v": "subprocess.Popen"
+    },
+    {
+     "k": "deser_call",
+     "line": 17,
+     "req": 0,
+     "v": [
+      "subprocess.Popen",
+      "(['id'],)"
+     ]
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "cookies": {
+       "prefs": "Y3N1YnByb2Nlc3MKUG9wZW4KKChTJ2lkJwpsdFIu"
+      },
+      "path": "/prefs"
+     }
+    ]
+   },
+   "trace": "e9b074e7fd14fd37",
+   "violates": true
+  }
+ ]
+}

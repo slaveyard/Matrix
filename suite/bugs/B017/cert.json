@@ -1,0 +1,93 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "3e1ba87f7ba6193834750a6d16ad865840ebf8b1b3f8c66f942c7b4bb13e40ad",
+  "violating": 4,
+  "violating_paths": [
+   [
+    "7aeb742cbac9aad2",
+    10,
+    4
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-95",
+  "level": 2,
+  "shape": "a pattern that checks how the text starts, then the whole text is evaluated"
+ },
+ "coverage": {
+  "executable": 8,
+  "missed": []
+ },
+ "domain": {
+  "count": 17,
+  "digest": "73be49556ae78a93abc01e3df6866adfcc30862a1e13e80ebf60052d00b3046c"
+ },
+ "files": {
+  "item.json": "92f96b20f7a242b01b53e49f7bf36741c463152d268ab6a04157622a6921a9ee",
+  "oracle.py": "47625aa82d10fcf482be905c0485e202e0853fe408022974b552409e32ddd074",
+  "patch.json": "79513005b13614d7b041fa5a9b3892bfac18b75d703c29e53921baa8939dd31a",
+  "target.py": "0d4311974647fedc63df1498cc800741183f0daeb1ba2ade554d63f8649de970"
+ },
+ "fix": [
+  "WHOLE"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "WHOLE"
+ ],
+ "id": "B017",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   12
+  ],
+  "functions": {
+   "calc": [
+    10,
+    17
+   ]
+  },
+  "harm": [
+   15
+  ],
+  "lines": [
+   12,
+   15
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "WHOLE"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "code_exec",
+     "line": 15,
+     "req": 0,
+     "v": "1+__import__('os').system('id')"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "expr": "1+__import__('os').system('id')"
+      },
+      "path": "/calc"
+     }
+    ]
+   },
+   "trace": "7aeb742cbac9aad2",
+   "violates": true
+  }
+ ]
+}

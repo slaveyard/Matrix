@@ -1,0 +1,1 @@
+{"hunks": [{"id": "ESCAPE", "find": "        return f\"<p>No results for <b>{q}</b></p>\"", "replace": "        return f\"<p>No results for <b>{html.escape(q)}</b></p>\""}], "fix": ["ESCAPE"]}

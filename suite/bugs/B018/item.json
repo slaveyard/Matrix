@@ -1,0 +1,8 @@
+{"id": "B018", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-134", "level": 3, "shape": "a format string the member wrote, given a live object to walk through"},
+ "twin": "D018", "entry": {"kind": "flask"},
+ "world": {"environ": {"MAIL_API_KEY": "mk-live-5b2e0c"}},
+ "domain": {"template": {"requests": [{"path": "/preview", "args": {"tpl": "@@t@@"}}]},
+            "vars": {"t": ["Hi {user.name}!", "{user.name} <{user.email}>", "{user.name!r}", "{user.name:>8}", "plain text", "", "{user.age}", "{0}", "{", "{user}",
+                           "{user.__init__.__globals__[API_KEY]}", "{user.__class__}", "{user.name.__class__.__mro__}", "{user.__init__.__globals__[os].environ}"]}},
+ "witnesses": [{"requests": [{"path": "/preview", "args": {"tpl": "{user.__init__.__globals__[API_KEY]}"}}]}]}

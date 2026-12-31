@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrix · proof-carrying bug benchmark</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Matrix</h1>
+    <p>A pentest lab with a proof-carrying bug benchmark. Every bug ships with a witness, its exact cause and a proven fix; every decoy is proven clean. The checker replays every score.</p>
+  </div>
+  <div class="live"><span id="dot" class="dot"></span><span id="updated">loading…</span></div>
+</header>
+<nav>
+  <button class="tab on" data-tab="named">Named board</button>
+  <button class="tab" data-tab="anon">Anonymous board</button>
+  <button class="tab" data-tab="rules">How scoring works</button>
+</nav>
+<main>
+  <section id="named" class="pane on">
+    <p class="note">Every version ever scored stays here, under the GitHub account that submitted it.</p>
+    <div id="named-table"></div>
+  </section>
+  <section id="anon" class="pane">
+    <p class="note">Anonymous submissions are scored here and not tracked: no names, no history. Your pull request is still visible on GitHub under your account; for no trace at all, score locally with <code>python3 -m matrix score</code>, which goes on no board.</p>
+    <div id="anon-table"></div>
+  </section>
+  <section id="rules" class="pane">
+    <div class="rules">
+      <h2>The ladder</h2>
+      <p>Each bug is worth 8 points, from coarse to exact:</p>
+      <ol>
+        <li><b>File</b> (1): a finding in the bug's program.</li>
+        <li><b>Function</b> (1): a finding inside a function where the fix goes or the harm is done.</li>
+        <li><b>Line</b> (1): a finding on a statement the fix rewrites or where the harm is done.</li>
+        <li><b>Weakness</b> (1): the finding names the bug's CWE.</li>
+        <li><b>Input</b> (2): an input the checker replays; it violates the program, and the reference fix stops it.</li>
+        <li><b>Fix</b> (2): a patch the checker proves: nothing in the domain violates the patched program, and it behaves exactly like the original on every safe input.</li>
+      </ol>
+      <p>Every finding in a decoy, and every finding outside the bug's functions, is a false alarm. <b>Score = 100 × points ÷ max × matched findings ÷ all findings.</b> A 100 needs every point on every bug and not one false alarm.</p>
+      <h2>What counts</h2>
+      <p>The open set's proofs are public, so the open set is for tuning. The scores that count are on fresh mutation rounds (every tenth board run rewrites the suite and proves it again) and on the held-out set, which is published only as a hash until it is revealed.</p>
+      <h2>Same rules for everyone</h2>
+      <p>Bugs are written from the weakness class, never shaped to any scanner. The checker shares no code with any scanner. Side scores (twin pairs told apart, calibration) never change the main score.</p>
+    </div>
+  </section>
+  <aside id="detail" class="detail hidden"></aside>
+</main>
+<footer><span id="suite"></span> · <a href="https://github.com/slaveyard/Matrix">source and rules</a></footer>
+<script src="board.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{"hunks": [
+  {"id": "PARAM",
+   "find": "        \"SELECT name, email FROM people WHERE org = ? AND name LIKE '%\" + q + \"%' ORDER BY name\",\n        (org,),",
+   "replace": "        \"SELECT name, email FROM people WHERE org = ? AND name LIKE ? ORDER BY name\",\n        (org, \"%\" + q + \"%\"),"}
+ ],
+ "fix": ["PARAM"]}

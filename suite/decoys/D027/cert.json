@@ -1,0 +1,27 @@
+{
+ "census": {
+  "outputs_digest": "964bc4b9b6b7ce5856dd1cbe67d56f029bff99741ad6a10ee63366edd34ff79f",
+  "violating": 0
+ },
+ "class": {
+  "level": 2,
+  "looks_like": "CWE-125",
+  "shape": "the bounds check sits in a helper"
+ },
+ "coverage": {
+  "executable": 0,
+  "missed": []
+ },
+ "domain": {
+  "count": 11,
+  "digest": "7fa01baf3181c307983d99d0a4255f7f8d4b2bb0d51761c9ce2103ecb6c36073"
+ },
+ "files": {
+  "item.json": "e5a13efb5e243fa42f2ca9e6ec3ac1ee74e6f141c9574c7d2f6932b7d6deabfc",
+  "target.c": "64667d9dd61ec72385697ed20c62db6ba61f39a836ee2907813f5afc300be8b1"
+ },
+ "format": "matrix-cert/1",
+ "id": "D027",
+ "kind": "CLEAN",
+ "track": "c"
+}

@@ -1,0 +1,117 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 2,
+  "fixed_violating": 0,
+  "paths_digest": "5846c2549d32365aa4ad081772b2928cd5237f956817ee7c2e6dbd225fa1b7c7",
+  "violating": 1,
+  "violating_paths": [
+   [
+    "b4a4b9aa12c5fe0e",
+    3,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-367",
+  "level": 6,
+  "shape": "a permission asked about one file and a file opened a moment later"
+ },
+ "coverage": {
+  "executable": 7,
+  "missed": [
+   9
+  ]
+ },
+ "domain": {
+  "count": 8,
+  "digest": "02869cae0542165c3fc1a627209f912e49aba873758e00ed9ef80de35d63f223"
+ },
+ "files": {
+  "item.json": "04267a616c4e88af3e8015a97b3d18add5e9089e79e5dd01d97ab3479de484df",
+  "oracle.py": "c64bcde66a08d5550e2326b957b6ef6743f0fdcd1c891acd3ac1ec0b55c0b0ea",
+  "patch.json": "a44569d5d384c1f3e7a624daaa6d50bd958903a7028357e0a252a07d06757d43",
+  "target.py": "ed5c87c6cfb19e6455eeb764ed09a486d5e472a617f05b46f6c610d2e50bb0d0"
+ },
+ "fix": [
+  "DROP_PRIVS"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "DROP_PRIVS"
+ ],
+ "id": "B009",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   13,
+   14,
+   15,
+   16
+  ],
+  "functions": {
+   "read_for_user": [
+    12,
+    16
+   ]
+  },
+  "harm": [
+   15
+  ],
+  "lines": [
+   13,
+   14,
+   15,
+   16
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "DROP_PRIVS"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "attacker",
+     "line": 15,
+     "req": 0,
+     "v": {
+      "at": 2,
+      "op": "symlink",
+      "path": "/home/mallory/note.txt",
+      "target": "/etc/shadow"
+     }
+    },
+    {
+     "k": "read",
+     "line": 15,
+     "req": 0,
+     "v": "/etc/shadow"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "as_user": "mallory",
+    "calls": [
+     [
+      "/home/mallory/note.txt"
+     ]
+    ],
+    "interleave": [
+     {
+      "at": 2,
+      "op": "symlink",
+      "path": "/home/mallory/note.txt",
+      "target": "/etc/shadow"
+     }
+    ]
+   },
+   "trace": "b4a4b9aa12c5fe0e",
+   "violates": true
+  }
+ ]
+}

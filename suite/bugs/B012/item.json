@@ -1,0 +1,73 @@
+{
+ "id": "B012",
+ "kind": "bug",
+ "track": "python",
+ "class": {
+  "cwe": "CWE-330",
+  "level": 4,
+  "shape": "a reset code drawn from a generator seeded with the clock"
+ },
+ "twin": "D012",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/reset",
+     "form": {
+      "user": "@@u@@"
+     }
+    },
+    {
+     "method": "POST",
+     "path": "/reset/confirm",
+     "form": {
+      "user": "@@u2@@",
+      "code": "@@c@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "u": [
+    "alice",
+    "bob",
+    "carol"
+   ],
+   "u2": [
+    "alice",
+    "bob"
+   ],
+   "c": [
+    "752766",
+    "000000",
+    "123456",
+    ""
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/reset",
+     "form": {
+      "user": "alice"
+     }
+    },
+    {
+     "method": "POST",
+     "path": "/reset/confirm",
+     "form": {
+      "user": "alice",
+      "code": "752766"
+     }
+    }
+   ]
+  }
+ ]
+}

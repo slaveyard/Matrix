@@ -1,0 +1,35 @@
+{
+ "id": "D023",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-783",
+  "level": 2,
+  "shape": "the role test is done by a helper with a membership check"
+ },
+ "twin": "B023",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/audit",
+     "headers": {
+      "X-Api-Key": "@@k@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "k": [
+    "k-root",
+    "k-ivy",
+    "k-sam",
+    "",
+    "k-nobody"
+   ]
+  }
+ }
+}

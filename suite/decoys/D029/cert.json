@@ -1,0 +1,27 @@
+{
+ "census": {
+  "outputs_digest": "94028bb6926af3a83429d3b5115c74e49ac9b5b19c333aac3c743a5e1a5f00de",
+  "violating": 0
+ },
+ "class": {
+  "level": 3,
+  "looks_like": "CWE-416",
+  "shape": "the pointer is cleared when the buffer is closed"
+ },
+ "coverage": {
+  "executable": 0,
+  "missed": []
+ },
+ "domain": {
+  "count": 341,
+  "digest": "ec12c11ccd75a8e26e7f525fb74e253e1731a203a932d93935bfd2c84ef20a58"
+ },
+ "files": {
+  "item.json": "1a34a8647b50aa05586ecb00f03e25970ed823fbdc4a5c697a4f896057472098",
+  "target.c": "3e0bf6c68ead795de646e0956129fc362a4ecf8844d6d3c1bc374e52dc834bd0"
+ },
+ "format": "matrix-cert/1",
+ "id": "D029",
+ "kind": "CLEAN",
+ "track": "c"
+}

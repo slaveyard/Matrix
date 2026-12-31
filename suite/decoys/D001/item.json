@@ -1,0 +1,44 @@
+{
+ "id": "D001",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-862",
+  "level": 2,
+  "shape": "the owner check lives in a decorator, not in the view"
+ },
+ "twin": "B001",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {},
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/docs/@@doc@@",
+     "cookies": {
+      "session": "@@tok@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "doc": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "01",
+    "x"
+   ],
+   "tok": [
+    "t-alice",
+    "t-bob",
+    "",
+    "t-mallory"
+   ]
+  }
+ }
+}

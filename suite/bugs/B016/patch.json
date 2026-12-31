@@ -1,0 +1,2 @@
+{"hunks": [{"id": "ONE_LINE", "find": "        log.warning(\"failed sign-in for user %s\", user)\n",
+  "replace": "        log.warning(\"failed sign-in for user %s\", user.replace(\"\\n\", \"\\\\n\").replace(\"\\r\", \"\\\\r\"))\n"}], "fix": ["ONE_LINE"]}

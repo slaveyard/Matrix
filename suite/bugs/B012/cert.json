@@ -1,0 +1,108 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "54f8b65f52684a75eff71c5d115a242c277928fb271d028cb15b5f563dacac83",
+  "violating": 2,
+  "violating_paths": [
+   [
+    "51bb238a3c571934",
+    2,
+    2
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-330",
+  "level": 4,
+  "shape": "a reset code drawn from a generator seeded with the clock"
+ },
+ "coverage": {
+  "executable": 17,
+  "missed": []
+ },
+ "domain": {
+  "count": 24,
+  "digest": "fc6e6425e7bbb56d4cdf246818bf0e39ea5df6ef3f4aba0fb197720a884bc2f4"
+ },
+ "files": {
+  "item.json": "1058fa3d6658b7673252402b9e370e12783596dc1c03c57bda91b752d7118dd3",
+  "oracle.py": "beb65ed6d2ca455487e45e8a82369817db73f01129333bba942b53a3ab7397e4",
+  "patch.json": "21a1bfc57c026e55562420e8953c06bed11e33e602961b7759b0595984963e0f",
+  "target.py": "782d71bf34f45f8e79e664405292fef8cc0073a376bc19aa8ac5f0db2bd9fdd5"
+ },
+ "fix": [
+  "CSPRNG"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "CSPRNG"
+ ],
+ "id": "B012",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   18,
+   19
+  ],
+  "functions": {
+   "confirm": [
+    25,
+    31
+   ],
+   "start_reset": [
+    14,
+    21
+   ]
+  },
+  "harm": [
+   31
+  ],
+  "lines": [
+   18,
+   19,
+   31
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "CSPRNG"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 31,
+     "req": 1,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "form": {
+       "user": "alice"
+      },
+      "method": "POST",
+      "path": "/reset"
+     },
+     {
+      "form": {
+       "code": "752766",
+       "user": "alice"
+      },
+      "method": "POST",
+      "path": "/reset/confirm"
+     }
+    ]
+   },
+   "trace": "51bb238a3c571934",
+   "violates": true
+  }
+ ]
+}

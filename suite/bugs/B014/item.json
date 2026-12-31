@@ -1,0 +1,9 @@
+{"id": "B014", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-601", "level": 1, "shape": "a destination accepted because the right words appear somewhere in it"},
+ "twin": "D014", "entry": {"kind": "flask"},
+ "domain": {"template": {"requests": [{"path": "/continue", "args": {"next": "@@n@@"}}]},
+            "vars": {"n": ["/", "/home", "/a?b=1", "https://example.com/account", "http://example.com/x", "https://shop.example.com/cart", "settings",
+                           "https://evil.example/?example.com", "//evil.example", "/\\evil.example", "/\t/evil.example", "https:evil.example/example.com",
+                           "https://example.com.evil.example/", "https://example.com@evil.example/", "javascript:alert(1)//example.com"]}},
+ "witnesses": [{"requests": [{"path": "/continue", "args": {"next": "//evil.example"}}]},
+               {"requests": [{"path": "/continue", "args": {"next": "https://evil.example/?example.com"}}]}]}

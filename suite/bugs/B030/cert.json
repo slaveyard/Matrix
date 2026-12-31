@@ -1,0 +1,74 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "fixed_violating": 0,
+  "outputs_digest": "a75c23cc32f6c8fe729aad691231ab928f4bf76c6b69c6cfc85a336006e92aaf",
+  "violating": 5
+ },
+ "class": {
+  "cwe": "CWE-193",
+  "cwe_also": [
+   "CWE-787"
+  ],
+  "level": 6,
+  "shape": "a terminator written one past the end when the name fills the buffer"
+ },
+ "domain": {
+  "count": 19,
+  "digest": "321bc56a0373980f5d103af7a0227b99703504d1231dd8323ddff515e4f9eb7a"
+ },
+ "files": {
+  "item.json": "91c2f8d9de40d3955c9cae19480352d2cebcd66fe62ba65b92b2fa32a249db6a",
+  "patch.json": "aaa9b2d1038267c4079df89e63d737c2aff60de4605f0abf54d62621705a1de1",
+  "target.c": "eaf2fd913e2a939a100a238fee1ae4500c7e12c1c91523d6b163f7d5de25b7d7"
+ },
+ "fix": [
+  "ROOM"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "ROOM"
+ ],
+ "id": "B030",
+ "kind": "FLAW",
+ "regions": {
+  "fix": [
+   11
+  ],
+  "functions": {
+   "entry": [
+    8,
+    18
+   ]
+  },
+  "harm": [
+   15
+  ],
+  "lines": [
+   11,
+   15
+  ]
+ },
+ "track": "c",
+ "witnesses": [
+  {
+   "cause": [
+    "ROOM"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "func": null,
+     "k": "ubsan",
+     "line": 15,
+     "v": "index 12 out of bounds for type 'char [12]'"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "hex": "787878787878787878787878"
+   },
+   "violates": true
+  }
+ ]
+}

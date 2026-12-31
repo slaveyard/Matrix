@@ -1,0 +1,56 @@
+name: boards
+on:
+  push:
+    branches: [main]
+    paths: ["submissions/**"]
+  workflow_dispatch:
+concurrency:
+  group: boards
+  cancel-in-progress: false
+jobs:
+  score:
+    # Runs the scorer, which replays inputs and patches from submissions. No write access here.
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Rebuild the boards
+        env:
+          MATRIX_ROUND_SECRET: ${{ secrets.MATRIX_ROUND_SECRET }}
+        run: python3 -m matrix board --out board-out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: board-out
+          path: board-out/
+  publish:
+    # Runs no code from submissions: it only copies the scorer's JSON and any new round into the repo.
+    needs: score
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: board-out
+          path: board-out
+      - name: Publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config core.hooksPath /dev/null
+          for f in board-out/data/*.json; do python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$f"; done
+          mkdir -p docs/data rounds
+          cp board-out/data/*.json docs/data/
+          if [ -d board-out/rounds ]; then cp -r board-out/rounds/. rounds/; fi
+          git config user.name "matrix-boards"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data rounds
+          git diff --cached --quiet || git commit -m "Boards: rescored after a merge"
+          git push

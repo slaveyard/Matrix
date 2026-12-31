@@ -1,0 +1,93 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "da53d2af0a5f9787c503705f761c16a95624f1928a24b4702a7a037418ee8efb",
+  "violating": 1,
+  "violating_paths": [
+   [
+    "62ed35fffdc36bf2",
+    4,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-613",
+  "cwe_also": [
+   "CWE-697"
+  ],
+  "level": 6,
+  "shape": "dates compared as text, and the text is not zero-padded"
+ },
+ "coverage": {
+  "executable": 9,
+  "missed": []
+ },
+ "domain": {
+  "count": 6,
+  "digest": "e8ae4839a1ff61ae1a94a68009bca94b469bd48a8d7468f7646e542b588bab6f"
+ },
+ "files": {
+  "item.json": "1687c0a4528cbe4eb7bda7851a40a20c4cf7c2ff30f1a4895e98ec9573b8382d",
+  "oracle.py": "bdc10b7a239fb20002f26eb9fabfd33bb6636ea7da86b42560f87d007e2f9e9e",
+  "patch.json": "7ff70029afcdf40d09ac3042de5d0c1a00376de1e5d9f5d07c7a70193374ef49",
+  "target.py": "fa8996d7973c3479cc7fb5e66d04be5ffcfc7c073edac85b2567c60210098bcb"
+ },
+ "fix": [
+  "AS_DATES"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "AS_DATES"
+ ],
+ "id": "B024",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   21
+  ],
+  "functions": {
+   "shared": [
+    16,
+    23
+   ]
+  },
+  "harm": [
+   23
+  ],
+  "lines": [
+   21,
+   23
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "AS_DATES"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 23,
+     "req": 0,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "path": "/s/L-q3"
+     }
+    ]
+   },
+   "trace": "62ed35fffdc36bf2",
+   "violates": true
+  }
+ ]
+}

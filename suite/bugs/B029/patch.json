@@ -1,0 +1,1 @@
+{"hunks": [{"id": "FORGET", "find": "        case 'c':\n            free(buf);\n            break;\n", "replace": "        case 'c':\n            free(buf);\n            buf = NULL;\n            used = 0;\n            break;\n"}], "fix": ["FORGET"]}

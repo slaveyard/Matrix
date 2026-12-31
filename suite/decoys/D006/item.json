@@ -1,0 +1,47 @@
+{
+ "id": "D006",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-88",
+  "level": 6,
+  "shape": "the same pattern as the bug, except it may not begin with a dash"
+ },
+ "twin": "B006",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "exec_output": {
+   "git": "PK\u0003\u0004"
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/export",
+     "args": {
+      "ref": "@@r@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "r": [
+    "main",
+    "v1.2",
+    "feature/x",
+    "_tmp",
+    "-o/srv/app/static/x",
+    "--remote",
+    "-v",
+    "--output",
+    "a b",
+    "x;id",
+    "../../etc",
+    ""
+   ]
+  }
+ }
+}

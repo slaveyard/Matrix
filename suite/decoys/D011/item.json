@@ -1,0 +1,47 @@
+{
+ "id": "D011",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-347",
+  "level": 6,
+  "shape": "the 'none' algorithm is named, and refused"
+ },
+ "twin": "B011",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "environ": {
+   "TOKEN_KEY": "k3y-that-no-input-knows"
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/admin/users",
+     "headers": {
+      "Authorization": "Bearer @@t@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "t": [
+    "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhbGljZSIsInJvbGUiOiJhZG1pbiJ9.jLiJmVPp7NhUSnXJqBBKROi9jVfjYHaERfTshd_ZTkg",
+    "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJib2IiLCJyb2xlIjoidXNlciJ9.yRMdBygtXKwdzXZSBqLWzXtgxuBasz6Ri_G43ArwRLo",
+    "eyJhbGciOiJub25lIn0.eyJzdWIiOiJldmUiLCJyb2xlIjoiYWRtaW4ifQ.",
+    "eyJhbGciOiJub25lIn0.eyJzdWIiOiJldmUiLCJyb2xlIjoidXNlciJ9.",
+    "eyJhbGciOiJOb25lIn0.eyJzdWIiOiJldmUiLCJyb2xlIjoiYWRtaW4ifQ.",
+    "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJldmUiLCJyb2xlIjoiYWRtaW4ifQ.1gH7taxn6qjUCYmpLLY7SVjkCtRPFLSc0175RJNxrTg",
+    "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhbGljZSIsInJvbGUiOiJhZG1pbiJ9.lZNa8RQVRI1qnlc9qFUos338JCfbIkgLgD0NRdQrAXs",
+    "a.b.c",
+    "",
+    "only.two",
+    "MQ.MQ.x",
+    "eyJhbGciOiAiSFMyNTYifQ.WzFd.x"
+   ]
+  }
+ }
+}

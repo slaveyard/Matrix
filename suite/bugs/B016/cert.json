@@ -1,0 +1,97 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 2,
+  "fixed_violating": 0,
+  "paths_digest": "f3ebd52fe86473e930d753a4676fdcef2df7d1e48bff7c6d083b0ce8c45107f0",
+  "violating": 6,
+  "violating_paths": [
+   [
+    "f91ef235b1a09dae",
+    26,
+    6
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-117",
+  "level": 1,
+  "shape": "a name the caller chose, written into the log as it came"
+ },
+ "coverage": {
+  "executable": 12,
+  "missed": []
+ },
+ "domain": {
+  "count": 27,
+  "digest": "f5e8f37370e633bd917a1e2846211d6f06d6df0d951c039a84a8b9858d658c3d"
+ },
+ "files": {
+  "item.json": "9cb09dc1bd71fa0dd1d6b52a0976963e8ad7e356cdccbbb9b32155f01868c37d",
+  "oracle.py": "2d9e2da82c6354fe7a7b04c5110a1bcfa3ccddcf5ef62c2083f71a1e696e5b91",
+  "patch.json": "7e739b8afefc1243ac99ad24c29e89a2f2e991fe5ae8b3147c76b66bd7844f82",
+  "target.py": "ca81262247bff7082a441e01919950705a34890cfd61fc2417e6cdc6ef89cbcd"
+ },
+ "fix": [
+  "ONE_LINE"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "ONE_LINE"
+ ],
+ "id": "B016",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   20
+  ],
+  "functions": {
+   "login": [
+    14,
+    23
+   ]
+  },
+  "harm": [
+   20
+  ],
+  "lines": [
+   20
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "ONE_LINE"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "log",
+     "line": 20,
+     "req": 0,
+     "v": {
+      "level": "WARNING",
+      "msg": "failed sign-in for user alice\n2026-01-01 INFO auth signed in: root"
+     }
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "form": {
+       "key": "wrong",
+       "user": "alice\n2026-01-01 INFO auth signed in: root"
+      },
+      "method": "POST",
+      "path": "/login"
+     }
+    ]
+   },
+   "trace": "f91ef235b1a09dae",
+   "violates": true
+  }
+ ]
+}

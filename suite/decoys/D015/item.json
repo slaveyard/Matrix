@@ -1,0 +1,41 @@
+{
+ "id": "D015",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-79",
+  "level": 2,
+  "shape": "every value passes through an escaping helper"
+ },
+ "twin": "B015",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/search",
+     "args": {
+      "q": "@@q@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "q": [
+    "",
+    "billing",
+    "NOTES",
+    "zzz",
+    "<script>alert(1)</script>",
+    "<img src=x onerror=alert(1)>",
+    "a&b",
+    "\"><svg onload=alert(1)>",
+    "it's",
+    "<b>FAQ</b>",
+    "Security notes"
+   ]
+  }
+ }
+}

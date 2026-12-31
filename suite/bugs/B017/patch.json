@@ -1,0 +1,1 @@
+{"hunks": [{"id": "WHOLE", "find": "    if not ARITH.match(expr):", "replace": "    if not ARITH.fullmatch(expr):"}], "fix": ["WHOLE"]}

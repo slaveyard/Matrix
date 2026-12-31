@@ -1,0 +1,95 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 4,
+  "fixed_violating": 0,
+  "paths_digest": "2a92d0b4acdf26e41530926e7e70f6ccf047001c7d3bb91604a99906e19dedf2",
+  "violating": 4,
+  "violating_paths": [
+   [
+    "c4677703cdd780bc",
+    8,
+    4
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-862",
+  "level": 1,
+  "shape": "a read path that never asks who owns the record"
+ },
+ "coverage": {
+  "executable": 12,
+  "missed": []
+ },
+ "domain": {
+  "count": 28,
+  "digest": "1e25c4ac0e5df576231a15c543415628727d6fff68074d124082600be42aa920"
+ },
+ "files": {
+  "item.json": "2c214bc189c71144c1c1124980b5e0db93d04372d3403b20e6152581c3c26411",
+  "oracle.py": "e421839cecf0a57915cd0c218cc4c0dcec601f4228a162fd1dc28af871131edc",
+  "patch.json": "d1471cb151a8acd2255805b0a95778e9bf5f3e1dd92d7e631211e6d22a637cb8",
+  "target.py": "001a418d658f99f9ca2c754b19f28ec2e33a534fd4a678fb7cec3bcbcbcb1a7f"
+ },
+ "fix": [
+  "OWNER"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "OWNER"
+ ],
+ "id": "B001",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   25,
+   26
+  ],
+  "functions": {
+   "read_doc": [
+    22,
+    27
+   ]
+  },
+  "harm": [
+   27
+  ],
+  "lines": [
+   25,
+   26,
+   27
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "OWNER"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 27,
+     "req": 0,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "cookies": {
+       "session": "t-bob"
+      },
+      "path": "/docs/1"
+     }
+    ]
+   },
+   "trace": "c4677703cdd780bc",
+   "violates": true
+  }
+ ]
+}

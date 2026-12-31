@@ -1,0 +1,119 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 6,
+  "fixed_violating": 0,
+  "paths_digest": "166e87dcd6f99d6cba3fe3dd42335da3d73c313495168070b520980482ad98bd",
+  "violating": 3,
+  "violating_paths": [
+   [
+    "3b2b609f62fd98ba",
+    2,
+    1
+   ],
+   [
+    "69ab80bcc8a1ea13",
+    6,
+    1
+   ],
+   [
+    "f9af9dac45df6318",
+    6,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-915",
+  "level": 4,
+  "shape": "every submitted field copied onto the record, including the ones that grant power"
+ },
+ "coverage": {
+  "executable": 14,
+  "missed": []
+ },
+ "domain": {
+  "count": 24,
+  "digest": "9a00d9fbf73121934d8c5770fc2d106ca06e43aa04be9dabead1b475822bc9d2"
+ },
+ "files": {
+  "item.json": "770e35bf20bc61e4ad8a728f96339ca74f40bd2c4e008d1bca5e9c4d900fa98a",
+  "oracle.py": "16ce2f31bda7f12cbca495c759e51df8562fecf1ddccde3b14a1a80a672b4d7a",
+  "patch.json": "e2755ca8b13103eb6a7f39911b7ae64b3f29147a5813518401b548ba672104ed",
+  "target.py": "16ec7836ac612a5986aef50f0a9036a43a06ad72f24d2c878e009727bf960f5f"
+ },
+ "fix": [
+  "ALLOWLIST"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "ALLOWLIST"
+ ],
+ "id": "B020",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   20,
+   21
+  ],
+  "functions": {
+   "staff_reports": [
+    26,
+    29
+   ],
+   "update_profile": [
+    18,
+    22
+   ]
+  },
+  "harm": [
+   29
+  ],
+  "lines": [
+   20,
+   21,
+   29
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "ALLOWLIST"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 29,
+     "req": 1,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "cookies": {
+       "sid": "s-ana"
+      },
+      "form": {
+       "role": "staff"
+      },
+      "method": "POST",
+      "path": "/profile"
+     },
+     {
+      "cookies": {
+       "sid": "s-ana"
+      },
+      "path": "/staff"
+     }
+    ]
+   },
+   "trace": "69ab80bcc8a1ea13",
+   "violates": true
+  }
+ ]
+}

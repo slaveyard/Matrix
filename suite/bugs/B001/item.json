@@ -1,0 +1,8 @@
+{"id": "B001", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-862", "level": 1, "shape": "a read path that never asks who owns the record"},
+ "twin": "D001",
+ "entry": {"kind": "flask"},
+ "world": {},
+ "domain": {"template": {"requests": [{"path": "/docs/@@doc@@", "cookies": {"session": "@@tok@@"}}]},
+            "vars": {"doc": ["0", "1", "2", "3", "4", "01", "x"], "tok": ["t-alice", "t-bob", "", "t-mallory"]}},
+ "witnesses": [{"requests": [{"path": "/docs/1", "cookies": {"session": "t-bob"}}]}]}

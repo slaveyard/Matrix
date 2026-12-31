@@ -1,0 +1,53 @@
+{
+ "id": "B027",
+ "kind": "bug",
+ "track": "c",
+ "class": {
+  "cwe": "CWE-125",
+  "level": 2,
+  "shape": "a value read for as long as its own length field says"
+ },
+ "twin": "D027",
+ "domain": {
+  "inputs": [
+   {
+    "hex": ""
+   },
+   {
+    "hex": "07"
+   },
+   {
+    "hex": "0703616263"
+   },
+   {
+    "hex": "0102787907017a"
+   },
+   {
+    "hex": "070a6162"
+   },
+   {
+    "hex": "07ff"
+   },
+   {
+    "hex": "01c8"
+   },
+   {
+    "hex": "07026162070561"
+   },
+   {
+    "hex": "0700"
+   },
+   {
+    "hex": "030007026869"
+   },
+   {
+    "hex": "07036162630109"
+   }
+  ]
+ },
+ "witnesses": [
+  {
+   "hex": "070a6162"
+  }
+ ]
+}

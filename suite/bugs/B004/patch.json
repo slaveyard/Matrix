@@ -1,0 +1,5 @@
+{"hunks": [
+  {"id": "PARAM", "find": "db.execute(\"SELECT bio FROM bios WHERE handle = '%s'\" % handle)",
+   "replace": "db.execute(\"SELECT bio FROM bios WHERE handle = ?\", (handle,))"}
+ ],
+ "fix": ["PARAM"]}

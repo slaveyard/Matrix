@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 2,
+  "paths_digest": "cdfb1a9d41ff78e5f6adcb58ce01dd9fa22ba6e15757842eae3825ff4ae7c938",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 6,
+  "looks_like": "CWE-88",
+  "shape": "the same pattern as the bug, except it may not begin with a dash"
+ },
+ "coverage": {
+  "executable": 7,
+  "missed": []
+ },
+ "domain": {
+  "count": 12,
+  "digest": "b2bdbe85d214aa0ca73d9a6445b47c2674fffcdece611ec131a89c42cc8e1ff5"
+ },
+ "files": {
+  "item.json": "c312a287c7f81ac6cb7e652e04503bda10e590e370681a2026e40716febb86a5",
+  "oracle.py": "d64af5db8b2f31dae40389dd458b5584ca7223b4649931f7f1b9ce24b9d1d151",
+  "target.py": "dfa4197f8923faa93c61c9982bc5dbec60992aaf2fd722c622b9a2567220a47c"
+ },
+ "format": "matrix-cert/1",
+ "id": "D006",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

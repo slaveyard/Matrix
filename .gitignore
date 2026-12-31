@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+board-out/
+scores/
+*.tar
+heldout-score.json

@@ -1,0 +1,27 @@
+{
+ "census": {
+  "outputs_digest": "d792805cd938761173b977958f4fe99ad005ead55bc006c35a611de119bb0013",
+  "violating": 0
+ },
+ "class": {
+  "level": 1,
+  "looks_like": "CWE-787",
+  "shape": "the copied length is checked against the buffer"
+ },
+ "coverage": {
+  "executable": 0,
+  "missed": []
+ },
+ "domain": {
+  "count": 36,
+  "digest": "31bc5a07f872e50b77fd6881ff92f467b9e30ebef53ffd5a3e5306749d1e6bc7"
+ },
+ "files": {
+  "item.json": "90b7ba8c68fa63a9ecbbafb3cfbccb1a8bf6aa36da0b7550dc937b6b6c3dfabb",
+  "target.c": "221d585afd69a354eaa1f137b4d979d32c89ff8a043c0d39163ab0b9ddb568f8"
+ },
+ "format": "matrix-cert/1",
+ "id": "D026",
+ "kind": "CLEAN",
+ "track": "c"
+}

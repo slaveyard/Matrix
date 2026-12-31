@@ -1,0 +1,1 @@
+{"hunks": [{"id": "ROLES", "find": "    if who[\"role\"] == \"admin\" or \"auditor\":", "replace": "    if who[\"role\"] in (\"admin\", \"auditor\"):"}], "fix": ["ROLES"]}

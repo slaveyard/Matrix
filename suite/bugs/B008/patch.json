@@ -1,0 +1,3 @@
+{"hunks": [{"id": "CONTAIN", "find": "        dest = os.path.join(THEMES, member.filename)\n",
+            "replace": "        dest = os.path.normpath(os.path.join(THEMES, member.filename))\n        if not dest.startswith(THEMES + os.sep):\n            abort(400)\n"}],
+ "fix": ["CONTAIN"]}

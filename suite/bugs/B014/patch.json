@@ -1,0 +1,5 @@
+{"hunks": [
+ {"id": "IMPORTS", "support": true, "find": "from flask import Flask, request, redirect\n", "replace": "import re\nimport urllib.parse\nfrom flask import Flask, request, redirect\n"},
+ {"id": "SAME_SITE", "find": "    if \"example.com\" in target or target.startswith(\"/\"):\n",
+  "replace": "    clean = re.sub(r\"[\\t\\n\\r]\", \"\", target).strip().replace(\"\\\\\", \"/\")\n    probe = urllib.parse.urlsplit(clean)\n    host = probe.hostname or \"\"\n    local = not probe.scheme and not probe.netloc and clean.startswith(\"/\")\n    ours = probe.scheme in (\"http\", \"https\") and (host == \"example.com\" or host.endswith(\".example.com\"))\n    if local or ours:\n"}],
+ "fix": ["IMPORTS", "SAME_SITE"]}

@@ -1,0 +1,5 @@
+{"hunks": [
+  {"id": "IMPORT", "support": true, "find": "import random\n", "replace": "import random\nimport secrets\n"},
+  {"id": "CSPRNG", "find": "    random.seed(int(time.time()))\n    CODES[user] = \"%06d\" % random.randint(0, 999999)\n",
+   "replace": "    CODES[user] = secrets.token_hex(8)\n"}],
+ "fix": ["IMPORT", "CSPRNG"]}

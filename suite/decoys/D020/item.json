@@ -1,0 +1,66 @@
+{
+ "id": "D020",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-915",
+  "level": 1,
+  "shape": "submitted fields are copied only if they are on the list"
+ },
+ "twin": "B020",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/profile",
+     "cookies": {
+      "sid": "@@s@@"
+     },
+     "form": "@@f@@"
+    },
+    {
+     "path": "/staff",
+     "cookies": {
+      "sid": "@@s@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "s": [
+    "s-ana",
+    "bad",
+    "s-sam"
+   ],
+   "f": [
+    {
+     "display_name": "Ana B"
+    },
+    {
+     "bio": "hi"
+    },
+    {
+     "role": "staff"
+    },
+    {
+     "display_name": "x",
+     "role": "staff"
+    },
+    {
+     "theme": "dark"
+    },
+    {
+     "Role": "staff"
+    },
+    {
+     "role": "member"
+    },
+    {}
+   ]
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 9,
+  "paths_digest": "9a3eb30f98d06e7c9fe9ee4cde06977888b2954b5dff22f17994a72b61126342",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 2,
+  "looks_like": "CWE-22",
+  "shape": "the containment check sits in a helper the loop calls"
+ },
+ "coverage": {
+  "executable": 25,
+  "missed": []
+ },
+ "domain": {
+  "count": 12,
+  "digest": "0990baf658eeca462ad6c78e0bc13cada22e60b1ffb72b516bb60a41eb2b6181"
+ },
+ "files": {
+  "item.json": "41934870729e78ec2c4c464bc49419ef98ead26601cdd18c970455608a4bc53c",
+  "oracle.py": "2854b48aad7e57cc57d404f4d53d8675b6a6d470506a9894906416eacabe9c2a",
+  "target.py": "c8c7c2d954103be8acd903595d4b486e971ac4feb07c236cac05ea941b81ffa7"
+ },
+ "format": "matrix-cert/1",
+ "id": "D008",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

@@ -1,0 +1,78 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "fixed_violating": 0,
+  "outputs_digest": "bd82ee4ca2f46be5b263f81eb1d32ac27d9e659f8f5bdd2069090b5e4d1ed323",
+  "violating": 69
+ },
+ "class": {
+  "cwe": "CWE-416",
+  "cwe_also": [
+   "CWE-415"
+  ],
+  "level": 4,
+  "shape": "a buffer freed on close and still used afterwards"
+ },
+ "domain": {
+  "count": 341,
+  "digest": "ec12c11ccd75a8e26e7f525fb74e253e1731a203a932d93935bfd2c84ef20a58"
+ },
+ "files": {
+  "item.json": "615e20545300861164aeec9e12124dcffafc9c600e3f27acac1c27efafa646cb",
+  "patch.json": "5070a49a5c09b54cb97af1bf76d6ab746edd9fd8fb9f17f84eb1a8201851d3d2",
+  "target.c": "be369310e2690200ff46e57991ea4127f9a841b7e82e4fe307b417c84e35f2aa"
+ },
+ "fix": [
+  "FORGET"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "FORGET"
+ ],
+ "id": "B029",
+ "kind": "FLAW",
+ "regions": {
+  "fix": [
+   23,
+   24,
+   25
+  ],
+  "functions": {
+   "entry": [
+    7,
+    36
+   ]
+  },
+  "harm": [
+   21
+  ],
+  "lines": [
+   21,
+   23,
+   24,
+   25
+  ]
+ },
+ "track": "c",
+ "witnesses": [
+  {
+   "cause": [
+    "FORGET"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "func": "entry",
+     "k": "asan",
+     "line": 21,
+     "v": "heap-use-after-free write"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "hex": "6e637770"
+   },
+   "violates": true
+  }
+ ]
+}

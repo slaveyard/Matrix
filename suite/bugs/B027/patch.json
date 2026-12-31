@@ -1,0 +1,1 @@
+{"hunks": [{"id": "BOUNDS", "find": "        if (tag == 7) {\n", "replace": "        if (tag == 7) {\n            if (i + 2 + (size_t)len > size)\n                return -1;\n"}], "fix": ["BOUNDS"]}

@@ -1,0 +1,1 @@
+{"hunks": [{"id": "WIDE", "find": "    uint16_t bytes = width * height * 4;\n", "replace": "    size_t bytes = (size_t)width * height * 4;\n"}], "fix": ["WIDE"]}

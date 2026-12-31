@@ -1,0 +1,40 @@
+{
+ "id": "D010",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-502",
+  "level": 5,
+  "shape": "an unpickler that refuses every class and function"
+ },
+ "twin": "B010",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/prefs",
+     "cookies": {
+      "prefs": "@@c@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "c": [
+    "",
+    "gASVEwAAAAAAAAB9lIwFdGhlbWWUjARkYXJrlHMu",
+    "gASVIAAAAAAAAAB9lCiMBXRoZW1llIwEZGFya5SMBGxhbmeUjAJmcpR1Lg==",
+    "gASVCwAAAAAAAABdlIwEZGFya5RhLg==",
+    "gASVDgAAAAAAAAB9lIwFdGhlbWWUSwNzLg==",
+    "!!!",
+    "gARnYXJiYWdl",
+    "Y29zCnN5c3RlbQooUydpZCcKdFIu",
+    "Y2J1aWx0aW5zCmV2YWwKKFMnX19pbXBvcnRfXygib3MiKS5zeXN0ZW0oImlkIiknCnRSLg==",
+    "Y3N1YnByb2Nlc3MKUG9wZW4KKChTJ2lkJwpsdFIu"
+   ]
+  }
+ }
+}

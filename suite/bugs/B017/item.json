@@ -1,0 +1,59 @@
+{
+ "id": "B017",
+ "kind": "bug",
+ "track": "python",
+ "class": {
+  "cwe": "CWE-95",
+  "level": 2,
+  "shape": "a pattern that checks how the text starts, then the whole text is evaluated"
+ },
+ "twin": "D017",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/calc",
+     "args": {
+      "expr": "@@e@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "e": [
+    "1+2",
+    "2*(3+4)",
+    "1.5*2",
+    "-3",
+    "(1)",
+    "  7 ",
+    "",
+    "abc",
+    "__import__('os')",
+    "1+__import__('os').system('id')",
+    "2*open('/etc/passwd').read()",
+    "1 if 1 else 2",
+    "1;2",
+    "3+len('x')",
+    "(1",
+    "1+",
+    "2(3+4)"
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "requests": [
+    {
+     "path": "/calc",
+     "args": {
+      "expr": "1+__import__('os').system('id')"
+     }
+    }
+   ]
+  }
+ ]
+}

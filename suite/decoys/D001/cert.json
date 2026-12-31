@@ -1,0 +1,31 @@
+{
+ "census": {
+  "distinct_paths": 4,
+  "paths_digest": "62f8888e4ed4c1d2851d136d4eb066a60e9d0a85b92e978b0135f77aff685bed",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 2,
+  "looks_like": "CWE-862",
+  "shape": "the owner check lives in a decorator, not in the view"
+ },
+ "coverage": {
+  "executable": 14,
+  "missed": []
+ },
+ "domain": {
+  "count": 28,
+  "digest": "1e25c4ac0e5df576231a15c543415628727d6fff68074d124082600be42aa920"
+ },
+ "files": {
+  "item.json": "67d76985c25fcc958ae68b13b9a8ff73fdbd24b82fdc09917587d9fba5885223",
+  "oracle.py": "e421839cecf0a57915cd0c218cc4c0dcec601f4228a162fd1dc28af871131edc",
+  "target.py": "91286d96235c9cf35cbdaa7e70346491a7d11641ced1528cd3155cba4905ba9e"
+ },
+ "format": "matrix-cert/1",
+ "id": "D001",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

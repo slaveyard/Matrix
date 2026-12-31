@@ -1,0 +1,27 @@
+{
+ "census": {
+  "outputs_digest": "d13f86d334cf717a4b516a23d0643d794f725b8d234c4be22e1b9058a2a5e7ac",
+  "violating": 0
+ },
+ "class": {
+  "level": 4,
+  "looks_like": "CWE-190",
+  "shape": "the size is multiplied in sixteen bits, but the guard keeps it below the limit"
+ },
+ "coverage": {
+  "executable": 0,
+  "missed": []
+ },
+ "domain": {
+  "count": 14,
+  "digest": "bf4655f51d3989fe6b6a700f5ca58967c2f258b93c5f7aa67b70ce16e2e289ae"
+ },
+ "files": {
+  "item.json": "9683da10481879e0acf7be46d3aa734ca57522752dee44f845018732c3b8163d",
+  "target.c": "d916746e477501f4f54b3bb0a1031c1b3ea9047a4cf93802eb6f12838ec44466"
+ },
+ "format": "matrix-cert/1",
+ "id": "D028",
+ "kind": "CLEAN",
+ "track": "c"
+}

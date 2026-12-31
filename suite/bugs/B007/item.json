@@ -1,0 +1,7 @@
+{"id": "B007", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-22", "level": 6, "shape": "a prefix test on a path string that a sibling folder also passes"},
+ "twin": "D007", "entry": {"kind": "flask"},
+ "world": {"fs": {"/srv/app/files/readme.txt": "welcome", "/srv/app/files/docs/guide.txt": "how to", "/srv/app/files-private/keys.txt": "AKIA-PRIVATE-KEY", "/etc/passwd": "root:x:0:0"}},
+ "domain": {"template": {"requests": [{"path": "/download", "args": {"name": "@@n@@"}}]},
+            "vars": {"n": ["readme.txt", "docs/guide.txt", "nope.txt", "../files/readme.txt", "docs/../readme.txt", "../files-private/keys.txt", "../files-private", "../../../etc/passwd", "/etc/passwd", "..", "", "./readme.txt"]}},
+ "witnesses": [{"requests": [{"path": "/download", "args": {"name": "../files-private/keys.txt"}}]}]}

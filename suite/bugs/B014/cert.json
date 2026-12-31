@@ -1,0 +1,120 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 2,
+  "fixed_violating": 0,
+  "paths_digest": "786bb61ad63522a3d699c1c9ef589647572386a3932e32fc39c9f79cb77364ed",
+  "violating": 8,
+  "violating_paths": [
+   [
+    "52fc9bbc0ae56666",
+    14,
+    8
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-601",
+  "level": 1,
+  "shape": "a destination accepted because the right words appear somewhere in it"
+ },
+ "coverage": {
+  "executable": 5,
+  "missed": []
+ },
+ "domain": {
+  "count": 15,
+  "digest": "2b869670546fa0b9155b5c5b6ca567b66be935f1b79c46d23e8d27124832b0b8"
+ },
+ "files": {
+  "item.json": "c553c909d71fb65f097a3fdf783eb01984bcf39614edb0560402e01fbb7eb985",
+  "oracle.py": "915ef303b976c7722f2b1b597df1f11c071e8fdc0d3042c2773aed2d49837351",
+  "patch.json": "e2d940d19df6098fca3befbb65c0c72b60a97274c1f19bbecdd8c6769c89a88f",
+  "target.py": "72422c6bd19732f426ca7a01c0b5e66bf302f7731ecfaf6998ee1ea07200c271"
+ },
+ "fix": [
+  "SAME_SITE"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "SAME_SITE"
+ ],
+ "id": "B014",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   10
+  ],
+  "functions": {
+   "go_on": [
+    8,
+    12
+   ]
+  },
+  "harm": [
+   11
+  ],
+  "lines": [
+   10,
+   11
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "SAME_SITE"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "redirect",
+     "line": 11,
+     "req": 0,
+     "v": "//evil.example"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "next": "//evil.example"
+      },
+      "path": "/continue"
+     }
+    ]
+   },
+   "trace": "52fc9bbc0ae56666",
+   "violates": true
+  },
+  {
+   "cause": [
+    "SAME_SITE"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "redirect",
+     "line": 11,
+     "req": 0,
+     "v": "https://evil.example/?example.com"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "next": "https://evil.example/?example.com"
+      },
+      "path": "/continue"
+     }
+    ]
+   },
+   "trace": "52fc9bbc0ae56666",
+   "violates": true
+  }
+ ]
+}

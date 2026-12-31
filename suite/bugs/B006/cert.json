@@ -1,0 +1,98 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 2,
+  "fixed_violating": 0,
+  "paths_digest": "8ee8bbb758b51da0a0fd7c004e68e4c4050024f979c354497b9774d86f1892cc",
+  "violating": 4,
+  "violating_paths": [
+   [
+    "27d2f8cd5d811c22",
+    9,
+    4
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-88",
+  "level": 3,
+  "shape": "no shell, an argument list, and still the caller writes git's options"
+ },
+ "coverage": {
+  "executable": 7,
+  "missed": []
+ },
+ "domain": {
+  "count": 12,
+  "digest": "b2bdbe85d214aa0ca73d9a6445b47c2674fffcdece611ec131a89c42cc8e1ff5"
+ },
+ "files": {
+  "item.json": "703c9aa24920792f5011642218b3e113bb827bddb583fdc5c2702d98c5ba082f",
+  "oracle.py": "d64af5db8b2f31dae40389dd458b5584ca7223b4649931f7f1b9ce24b9d1d151",
+  "patch.json": "4a28a880a37391217c110d97b1409a32c9c4857ff0176a40a3e8529bfb8d2c10",
+  "target.py": "81f0a69606a16a4e4c00b116f68f9f05efd8b0c6704568798fa3673a0b07ef00"
+ },
+ "fix": [
+  "NO_DASH"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "NO_DASH"
+ ],
+ "id": "B006",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   7
+  ],
+  "functions": {
+   "export": [
+    11,
+    16
+   ]
+  },
+  "harm": [
+   15
+  ],
+  "lines": [
+   7,
+   15
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "NO_DASH"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "exec",
+     "line": 15,
+     "req": 0,
+     "v": [
+      "git",
+      "archive",
+      "--format=zip",
+      "-o/srv/app/static/x"
+     ]
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "ref": "-o/srv/app/static/x"
+      },
+      "path": "/export"
+     }
+    ]
+   },
+   "trace": "27d2f8cd5d811c22",
+   "violates": true
+  }
+ ]
+}

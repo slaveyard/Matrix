@@ -1,0 +1,71 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "fixed_violating": 0,
+  "outputs_digest": "f9f0ec20552989c6f997529a918b6750ef87473a8cc8654493b3d586f0a2d8f9",
+  "violating": 3
+ },
+ "class": {
+  "cwe": "CWE-125",
+  "level": 2,
+  "shape": "a value read for as long as its own length field says"
+ },
+ "domain": {
+  "count": 11,
+  "digest": "7fa01baf3181c307983d99d0a4255f7f8d4b2bb0d51761c9ce2103ecb6c36073"
+ },
+ "files": {
+  "item.json": "04b731d743ad76b426eca62c06038449757c7ed50d10366b8b940a47d89b9192",
+  "patch.json": "bcb9ed40abec253fa766ee5330bd5601163803dcc4cb7f9104c78a1603723a51",
+  "target.c": "1623f62f838eccb7b4f645fdbc73282406364164560a6566169e301869f0a2db"
+ },
+ "fix": [
+  "BOUNDS"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "BOUNDS"
+ ],
+ "id": "B027",
+ "kind": "FLAW",
+ "regions": {
+  "fix": [
+   14
+  ],
+  "functions": {
+   "entry": [
+    6,
+    21
+   ]
+  },
+  "harm": [
+   15
+  ],
+  "lines": [
+   14,
+   15
+  ]
+ },
+ "track": "c",
+ "witnesses": [
+  {
+   "cause": [
+    "BOUNDS"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "func": "entry",
+     "k": "asan",
+     "line": 15,
+     "v": "heap-buffer-overflow read"
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "hex": "070a6162"
+   },
+   "violates": true
+  }
+ ]
+}

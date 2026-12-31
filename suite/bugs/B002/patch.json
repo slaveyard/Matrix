@@ -1,0 +1,9 @@
+{"hunks": [
+  {"id": "SHOW_OWNER",
+   "find": "    invoice = INVOICES.get(inv)\n    if invoice is None:\n        abort(404)\n    return jsonify(id=inv, total",
+   "replace": "    invoice = INVOICES.get(inv)\n    if invoice is None or invoice[\"account\"] != acct:\n        abort(404)\n    return jsonify(id=inv, total"},
+  {"id": "CANCEL_OWNER",
+   "find": "    invoice = INVOICES.get(inv)\n    if invoice is None:\n        abort(404)\n    invoice[\"status\"]",
+   "replace": "    invoice = INVOICES.get(inv)\n    if invoice is None or invoice[\"account\"] != acct:\n        abort(404)\n    invoice[\"status\"]"}
+ ],
+ "fix": ["SHOW_OWNER", "CANCEL_OWNER"]}

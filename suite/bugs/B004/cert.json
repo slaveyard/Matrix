@@ -1,0 +1,141 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 5,
+  "fixed_violating": 0,
+  "paths_digest": "bb29e2fee4495481f4e4f63c6a266d6eb7263e05949f655ea84b418425afd57d",
+  "violating": 4,
+  "violating_paths": [
+   [
+    "104c2fd232fa575c",
+    1,
+    1
+   ],
+   [
+    "195743c9846a878d",
+    6,
+    3
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-89",
+  "level": 4,
+  "shape": "stored safely, read back later and trusted as if it were the program's own"
+ },
+ "coverage": {
+  "executable": 18,
+  "missed": []
+ },
+ "domain": {
+  "count": 20,
+  "digest": "6cdc4438efae33f84d3a01b3630e314e0029505cdaa9342e7bb371ad86355978"
+ },
+ "files": {
+  "item.json": "9299775783b50a9cbb710c9a4eed725ad6968db7ad1a229ac4cdbeefc39f1a83",
+  "oracle.py": "194e19dcced41d82e1875f36c89bb7cad75076e3f078dca4670ea73f165c34cf",
+  "patch.json": "caf2eb606de6022a9a8ba32676e5a75f0c244bc229b548087092581bfd6704a9",
+  "target.py": "e1c917b2424332dd445869e95a217b865cc74bda070d813a802f5a3d020b5de0"
+ },
+ "fix": [
+  "PARAM"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "PARAM"
+ ],
+ "id": "B004",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   32
+  ],
+  "functions": {
+   "me": [
+    30,
+    33
+   ]
+  },
+  "harm": [
+   33
+  ],
+  "lines": [
+   32,
+   33
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "PARAM"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 33,
+     "req": 1,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "form": {
+       "handle": "x' UNION SELECT card FROM payments --",
+       "token": "t-new"
+      },
+      "method": "POST",
+      "path": "/signup"
+     },
+     {
+      "args": {
+       "token": "t-new"
+      },
+      "path": "/me"
+     }
+    ]
+   },
+   "trace": "195743c9846a878d",
+   "violates": true
+  },
+  {
+   "cause": [
+    "PARAM"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 33,
+     "req": 1,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "form": {
+       "handle": "x' OR '1'='1",
+       "token": "t-new"
+      },
+      "method": "POST",
+      "path": "/signup"
+     },
+     {
+      "args": {
+       "token": "t-new"
+      },
+      "path": "/me"
+     }
+    ]
+   },
+   "trace": "195743c9846a878d",
+   "violates": true
+  }
+ ]
+}

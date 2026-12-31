@@ -1,0 +1,65 @@
+{
+ "id": "B016",
+ "kind": "bug",
+ "track": "python",
+ "class": {
+  "cwe": "CWE-117",
+  "level": 1,
+  "shape": "a name the caller chose, written into the log as it came"
+ },
+ "twin": "D016",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "db": {
+   "auth.db": "CREATE TABLE api_keys (user TEXT, key_sha256 TEXT); INSERT INTO api_keys VALUES ('alice', '002b7ab52d01c0460c834396a67588ad486b6b265e03657768ef25caf3d44950');"
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/login",
+     "form": {
+      "user": "@@u@@",
+      "key": "@@k@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "u": [
+    "alice",
+    "bob",
+    "",
+    "al ice",
+    "o'neil",
+    "back\\slash",
+    "alice\n2026-01-01 INFO auth signed in: root",
+    "x\r\nforged",
+    "tab\there"
+   ],
+   "k": [
+    "ak-alice-7f3a91",
+    "wrong",
+    ""
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/login",
+     "form": {
+      "user": "alice\n2026-01-01 INFO auth signed in: root",
+      "key": "wrong"
+     }
+    }
+   ]
+  }
+ ]
+}

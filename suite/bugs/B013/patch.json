@@ -1,0 +1,2 @@
+{"hunks": [{"id": "HOST", "find": "    if not url.startswith(\"http://images.example.com\"):\n",
+  "replace": "    parts = urllib.parse.urlsplit(url)\n    if parts.scheme != \"http\" or parts.hostname != \"images.example.com\":\n"}], "fix": ["HOST"]}

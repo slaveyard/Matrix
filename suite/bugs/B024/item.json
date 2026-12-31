@@ -1,0 +1,6 @@
+{"id": "B024", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-613", "level": 6, "cwe_also": ["CWE-697"], "shape": "dates compared as text, and the text is not zero-padded"},
+ "twin": "D024", "entry": {"kind": "flask"},
+ "world": {"clock": 1768003200.0},
+ "domain": {"template": {"requests": [{"path": "/s/@@c@@"}]}, "vars": {"c": ["L-q3", "L-old", "L-new", "L-today", "L-feb", "L-none"]}},
+ "witnesses": [{"requests": [{"path": "/s/L-q3"}]}]}

@@ -1,0 +1,98 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 2,
+  "fixed_violating": 0,
+  "paths_digest": "c67204640448ca9a7037fc98037c0f0a86e0de1de5029711410c54a52d092db0",
+  "violating": 1,
+  "violating_paths": [
+   [
+    "308d6193b940aca2",
+    3,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-783",
+  "cwe_also": [
+   "CWE-480"
+  ],
+  "level": 2,
+  "shape": "a role test whose second half is a bare string, which is always true"
+ },
+ "coverage": {
+  "executable": 8,
+  "missed": [
+   16
+  ]
+ },
+ "domain": {
+  "count": 5,
+  "digest": "402aa28368ae71c130d85d0537f76c942e4ba81e2d1924bff90ab860930a4617"
+ },
+ "files": {
+  "item.json": "44ac9856ce4512fcb6fa1e04ab6955884f7ab06c7e087986091d057d57e78fcf",
+  "oracle.py": "644af034c1b8ac05b48bf63f3dc8ff82813cbd40aa1e93c1ac455507065de487",
+  "patch.json": "decd76973fc932b49f96832b58b23388d668a29cdf23d82c18125f4a4348cd46",
+  "target.py": "8671960ef121dc310b3f58d80b9e4902099d6ed9055590b572eae5157fb5cb41"
+ },
+ "fix": [
+  "ROLES"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "ROLES"
+ ],
+ "id": "B023",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   14
+  ],
+  "functions": {
+   "audit_log": [
+    10,
+    16
+   ]
+  },
+  "harm": [
+   15
+  ],
+  "lines": [
+   14,
+   15
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "ROLES"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "response",
+     "line": 15,
+     "req": 0,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "headers": {
+       "X-Api-Key": "k-sam"
+      },
+      "path": "/audit"
+     }
+    ]
+   },
+   "trace": "308d6193b940aca2",
+   "violates": true
+  }
+ ]
+}

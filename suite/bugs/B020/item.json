@@ -1,0 +1,88 @@
+{
+ "id": "B020",
+ "kind": "bug",
+ "track": "python",
+ "class": {
+  "cwe": "CWE-915",
+  "level": 4,
+  "shape": "every submitted field copied onto the record, including the ones that grant power"
+ },
+ "twin": "D020",
+ "entry": {
+  "kind": "flask"
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/profile",
+     "cookies": {
+      "sid": "@@s@@"
+     },
+     "form": "@@f@@"
+    },
+    {
+     "path": "/staff",
+     "cookies": {
+      "sid": "@@s@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "s": [
+    "s-ana",
+    "bad",
+    "s-sam"
+   ],
+   "f": [
+    {
+     "display_name": "Ana B"
+    },
+    {
+     "bio": "hi"
+    },
+    {
+     "role": "staff"
+    },
+    {
+     "display_name": "x",
+     "role": "staff"
+    },
+    {
+     "theme": "dark"
+    },
+    {
+     "Role": "staff"
+    },
+    {
+     "role": "member"
+    },
+    {}
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/profile",
+     "cookies": {
+      "sid": "s-ana"
+     },
+     "form": {
+      "role": "staff"
+     }
+    },
+    {
+     "path": "/staff",
+     "cookies": {
+      "sid": "s-ana"
+     }
+    }
+   ]
+  }
+ ]
+}

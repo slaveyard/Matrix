@@ -1,0 +1,4 @@
+{"hunks": [
+  {"id": "NO_DASH", "find": "REF = re.compile(r\"[\\w./-]+\")", "replace": "REF = re.compile(r\"[\\w.][\\w./-]*\")"}
+ ],
+ "fix": ["NO_DASH"]}

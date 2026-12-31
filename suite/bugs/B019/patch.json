@@ -1,0 +1,4 @@
+{"hunks": [{"id": "LINEAR",
+ "find": "def matches(pattern, name):\n    if not pattern:\n        return not name\n    if pattern[0] == \"*\":\n        return matches(pattern[1:], name) or (bool(name) and matches(pattern, name[1:]))\n    if name and pattern[0] in (\"?\", name[0]):\n        return matches(pattern[1:], name[1:])\n    return False\n",
+ "replace": "def matches(pattern, name):\n    p = n = 0\n    star, mark = -1, 0\n    while n < len(name):\n        if p < len(pattern) and pattern[p] == \"*\":\n            star, mark = p, n\n            p += 1\n        elif p < len(pattern) and pattern[p] in (\"?\", name[n]):\n            p += 1\n            n += 1\n        elif star != -1:\n            p = star + 1\n            mark += 1\n            n = mark\n        else:\n            return False\n    while p < len(pattern) and pattern[p] == \"*\":\n        p += 1\n    return p == len(pattern)\n"}],
+ "fix": ["LINEAR"]}

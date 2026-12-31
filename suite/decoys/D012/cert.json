@@ -1,0 +1,36 @@
+{
+ "census": {
+  "distinct_paths": 2,
+  "paths_digest": "9b335458249eb6a531152569945a96dea9ff73e50c2c7e9f2e955ec9388c4e41",
+  "violating": 0,
+  "violating_paths": []
+ },
+ "class": {
+  "level": 4,
+  "looks_like": "CWE-330",
+  "shape": "a clock-seeded generator sits in a branch that never runs"
+ },
+ "coverage": {
+  "executable": 20,
+  "missed": [
+   18,
+   19,
+   38,
+   39
+  ]
+ },
+ "domain": {
+  "count": 24,
+  "digest": "fc6e6425e7bbb56d4cdf246818bf0e39ea5df6ef3f4aba0fb197720a884bc2f4"
+ },
+ "files": {
+  "item.json": "55f95292a29652c914cd78dc8148b1fd33a58339c83c4be74f090401e3230c2a",
+  "oracle.py": "beb65ed6d2ca455487e45e8a82369817db73f01129333bba942b53a3ab7397e4",
+  "target.py": "cd85cf0f75f3b827bc9caa2eefee3af244f5f6df4e999886471dea7453cd926b"
+ },
+ "format": "matrix-cert/1",
+ "id": "D012",
+ "kind": "CLEAN",
+ "python": "3.13",
+ "track": "python"
+}

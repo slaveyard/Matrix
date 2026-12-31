@@ -1,0 +1,52 @@
+{
+ "id": "D025",
+ "kind": "decoy",
+ "track": "python",
+ "class": {
+  "looks_like": "CWE-22",
+  "level": 3,
+  "shape": "the name is decoded first, then filtered"
+ },
+ "twin": "B025",
+ "entry": {
+  "kind": "flask"
+ },
+ "world": {
+  "fs": {
+   "/srv/app/attachments/report.pdf": "%PDF-1.7",
+   "/srv/app/attachments/a b.txt": "spaced",
+   "/srv/app/attachments/sub/notes.txt": "notes",
+   "/srv/app/secrets.env": "DB_PASSWORD=hunter2",
+   "/etc/passwd": "root:x:0:0"
+  }
+ },
+ "domain": {
+  "template": {
+   "requests": [
+    {
+     "path": "/attachment",
+     "args": {
+      "name": "@@n@@"
+     }
+    }
+   ]
+  },
+  "vars": {
+   "n": [
+    "report.pdf",
+    "a%20b.txt",
+    "sub/notes.txt",
+    "sub%2fnotes.txt",
+    "nope",
+    "x..y.txt",
+    "../secrets.env",
+    "/etc/passwd",
+    "%2e%2e/secrets.env",
+    "%2E%2E%2Fsecrets.env",
+    "%2fetc/passwd",
+    "%252e%252e/secrets.env",
+    "sub/%2e%2e/report.pdf"
+   ]
+  }
+ }
+}

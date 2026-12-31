@@ -1,0 +1,6 @@
+{"hunks": [
+  {"id": "LOADER", "support": true, "find": "DEFAULTS = {\"theme\": \"light\", \"lang\": \"en\"}\n",
+   "replace": "DEFAULTS = {\"theme\": \"light\", \"lang\": \"en\"}\n\n\nclass PlainData(pickle.Unpickler):\n    def find_class(self, module, name):\n        raise pickle.UnpicklingError(\"no globals in preferences\")\n"},
+  {"id": "PLAIN", "find": "        data = pickle.loads(base64.b64decode(raw))\n",
+   "replace": "        data = PlainData(io.BytesIO(base64.b64decode(raw))).load()\n"}],
+ "fix": ["LOADER", "PLAIN"]}

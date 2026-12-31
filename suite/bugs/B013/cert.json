@@ -1,0 +1,135 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "e910f33825264c0b2d072692ed340a62d53348ad4b724422585c272a090e1c64",
+  "violating": 4,
+  "violating_paths": [
+   [
+    "4a3c1644190f3c68",
+    6,
+    3
+   ],
+   [
+    "a02b9706f2ea3ecf",
+    2,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-918",
+  "level": 2,
+  "shape": "a URL judged by how its text begins, fetched by where it really points"
+ },
+ "coverage": {
+  "executable": 8,
+  "missed": []
+ },
+ "domain": {
+  "count": 12,
+  "digest": "cc007b12dfe0f532d37d6c976c13bb0460570891f4af9920f0de1e5dec4e615f"
+ },
+ "files": {
+  "item.json": "a4834d09167e5119c2b534687803836b4b9622d8033478227d51272450359074",
+  "oracle.py": "cfe6edd97a60c803aa10c0b7a0ab9c419c8d25a5c15f189461f18c3e0f0fefc8",
+  "patch.json": "d67780b660a12e43f5a04d85317cfe926fb29a572427b565300c658987d7cf02",
+  "target.py": "abf9010ab4ebd7d041ef1a90dd92ab2f0e696aaa386cd081666d296502f761f1"
+ },
+ "fix": [
+  "HOST"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "HOST"
+ ],
+ "id": "B013",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   11
+  ],
+  "functions": {
+   "preview": [
+    9,
+    17
+   ]
+  },
+  "harm": [
+   14
+  ],
+  "lines": [
+   11,
+   14
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "HOST"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "fetch",
+     "line": 14,
+     "req": 0,
+     "v": {
+      "host": "169.254.169.254",
+      "port": null,
+      "scheme": "http",
+      "url": "http://images.example.com@169.254.169.254/latest/meta-data/"
+     }
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "url": "http://images.example.com@169.254.169.254/latest/meta-data/"
+      },
+      "path": "/preview"
+     }
+    ]
+   },
+   "trace": "4a3c1644190f3c68",
+   "violates": true
+  },
+  {
+   "cause": [
+    "HOST"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "fetch",
+     "line": 14,
+     "req": 0,
+     "v": {
+      "host": "images.example.com.evil.example",
+      "port": null,
+      "scheme": "http",
+      "url": "http://images.example.com.evil.example/x"
+     }
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "args": {
+       "url": "http://images.example.com.evil.example/x"
+      },
+      "path": "/preview"
+     }
+    ]
+   },
+   "trace": "4a3c1644190f3c68",
+   "violates": true
+  }
+ ]
+}

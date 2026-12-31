@@ -1,0 +1,5 @@
+{"hunks": [
+ {"id": "IMPORT", "support": true, "find": "import os\n", "replace": "import os\nimport string\n"},
+ {"id": "FIELDS_CLASS", "support": true, "find": "@app.route(\"/preview\")\n", "replace": "class TemplateFields(string.Formatter):\n    def get_field(self, field_name, args, kwargs):\n        if field_name not in (\"user.name\", \"user.email\"):\n            raise KeyError(field_name)\n        return super().get_field(field_name, args, kwargs)\n\n\n@app.route(\"/preview\")\n"},
+ {"id": "FIELDS", "find": "        return template.format(user=member)\n", "replace": "        return TemplateFields().format(template, user=member)\n"}],
+ "fix": ["IMPORT", "FIELDS_CLASS", "FIELDS"]}

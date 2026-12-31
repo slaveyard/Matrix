@@ -1,0 +1,4 @@
+{"hunks": [{"id": "DROP_PRIVS",
+  "find": "    if not os.access(path, os.R_OK):\n        raise PermissionError(path)\n    with open(path) as f:\n        return f.read()\n",
+  "replace": "    os.seteuid(os.getuid())\n    try:\n        with open(path) as f:\n            return f.read()\n    finally:\n        os.seteuid(0)\n"}],
+ "fix": ["DROP_PRIVS"]}

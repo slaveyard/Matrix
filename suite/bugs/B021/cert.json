@@ -1,0 +1,129 @@
+{
+ "census": {
+  "benign_changed": 0,
+  "distinct_paths": 3,
+  "fixed_violating": 0,
+  "paths_digest": "3d801e0c73dadfaf84a0224720c4b06ded935cdef3a33e3586f7b9b4f2622a31",
+  "violating": 2,
+  "violating_paths": [
+   [
+    "70c10f942a829bd0",
+    3,
+    1
+   ],
+   [
+    "fc73bb9e8f2c5774",
+    1,
+    1
+   ]
+  ]
+ },
+ "class": {
+  "cwe": "CWE-384",
+  "level": 4,
+  "shape": "a session id the browser brought along, kept as the signed-in session"
+ },
+ "coverage": {
+  "executable": 17,
+  "missed": []
+ },
+ "domain": {
+  "count": 8,
+  "digest": "1d380797429554cbc08630ada041b6e21333213b7bb7f336a1637c5b41203491"
+ },
+ "files": {
+  "item.json": "668bd42826fae3a55fc5bde705dda25e597b6e1b93a046944922238b3cc925f9",
+  "oracle.py": "af447f0b50fea0b2da056d49b336610326f6e8faa6dfcf155460c63731e367d8",
+  "patch.json": "ff77c085fcb3c24fbf5e48df6de2f8767425d98dd7f0ca55eeb0bcb7beb3c41b",
+  "target.py": "3c148d7fcfc9b0e8712a0a6757d2424e05fbde34e7f81893df02e6bc2f37c1ce"
+ },
+ "fix": [
+  "ROTATE"
+ ],
+ "format": "matrix-cert/1",
+ "hunks": [
+  "ROTATE"
+ ],
+ "id": "B021",
+ "kind": "FLAW",
+ "python": "3.13",
+ "regions": {
+  "fix": [
+   20
+  ],
+  "functions": {
+   "login": [
+    14,
+    24
+   ],
+   "me": [
+    28,
+    32
+   ]
+  },
+  "harm": [
+   23,
+   32
+  ],
+  "lines": [
+   20,
+   23,
+   32
+  ]
+ },
+ "track": "python",
+ "witnesses": [
+  {
+   "cause": [
+    "ROTATE"
+   ],
+   "fixed_safe": true,
+   "harm": [
+    {
+     "k": "set_cookie",
+     "line": 23,
+     "req": 0,
+     "v": {
+      "httponly": true,
+      "name": "sid",
+      "samesite": "Lax",
+      "secure": true,
+      "value": "planted-by-attacker"
+     }
+    },
+    {
+     "k": "response",
+     "line": 32,
+     "req": 1,
+     "v": 200
+    }
+   ],
+   "in_domain": true,
+   "input": {
+    "requests": [
+     {
+      "actor": "victim",
+      "cookies": {
+       "sid": "planted-by-attacker"
+      },
+      "form": {
+       "key": "ak-alice-7f3a91",
+       "user": "alice"
+      },
+      "method": "POST",
+      "path": "/login"
+     },
+     {
+      "actor": "attacker",
+      "cookies": {
+       "sid": "planted-by-attacker"
+      },
+      "path": "/me"
+     }
+    ]
+   },
+   "trace": "fc73bb9e8f2c5774",
+   "violates": true
+  }
+ ]
+}

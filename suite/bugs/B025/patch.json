@@ -1,0 +1,17 @@
+{
+ "hunks": [
+  {
+   "id": "DECODE_FIRST",
+   "find": "    if \"..\" in raw or raw.startswith(\"/\"):\n        abort(400)\n    name = urllib.parse.unquote(raw)\n",
+   "replace": "    name = urllib.parse.unquote(raw)\n    if \"..\" in name or name.startswith(\"/\"):\n        abort(400)\n"
+  },
+  {
+   "id": "CONTAIN",
+   "find": "    path = os.path.join(STORE, name)\n",
+   "replace": "    path = os.path.normpath(os.path.join(STORE, name))\n    if not path.startswith(STORE + os.sep):\n        abort(400)\n"
+  }
+ ],
+ "fix": [
+  "CONTAIN"
+ ]
+}

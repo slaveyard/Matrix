@@ -1,0 +1,5 @@
+{"id": "B023", "kind": "bug", "track": "python",
+ "class": {"cwe": "CWE-783", "level": 2, "cwe_also": ["CWE-480"], "shape": "a role test whose second half is a bare string, which is always true"},
+ "twin": "D023", "entry": {"kind": "flask"},
+ "domain": {"template": {"requests": [{"path": "/audit", "headers": {"X-Api-Key": "@@k@@"}}]}, "vars": {"k": ["k-root", "k-ivy", "k-sam", "", "k-nobody"]}},
+ "witnesses": [{"requests": [{"path": "/audit", "headers": {"X-Api-Key": "k-sam"}}]}]}

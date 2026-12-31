@@ -1,0 +1,499 @@
+{
+ "version": "2.1.0",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "bandit",
+     "version": "1.9.4"
+    }
+   },
+   "results": [
+    {
+     "ruleId": "B608",
+     "message": {
+      "text": "Possible SQL injection vector through string-based query construction."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B003/target.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-89",
+      "confidence": 0.6
+     }
+    },
+    {
+     "ruleId": "B608",
+     "message": {
+      "text": "Possible SQL injection vector through string-based query construction."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B004/target.py"
+        },
+        "region": {
+         "startLine": 32
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-89",
+      "confidence": 0.6
+     }
+    },
+    {
+     "ruleId": "B404",
+     "message": {
+      "text": "Consider possible security implications associated with the subprocess module."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B005/target.py"
+        },
+        "region": {
+         "startLine": 2
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B602",
+     "message": {
+      "text": "subprocess call with shell=True identified, security issue."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B005/target.py"
+        },
+        "region": {
+         "startLine": 13
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B404",
+     "message": {
+      "text": "Consider possible security implications associated with the subprocess module."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B006/target.py"
+        },
+        "region": {
+         "startLine": 3
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B607",
+     "message": {
+      "text": "Starting a process with a partial executable path"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B006/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B603",
+     "message": {
+      "text": "subprocess call - check for execution of untrusted input."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B006/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B403",
+     "message": {
+      "text": "Consider possible security implications associated with pickle module."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B010/target.py"
+        },
+        "region": {
+         "startLine": 4
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-502",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B301",
+     "message": {
+      "text": "Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B010/target.py"
+        },
+        "region": {
+         "startLine": 17
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-502",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B311",
+     "message": {
+      "text": "Standard pseudo-random generators are not suitable for security/cryptographic purposes."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B012/target.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-330",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B310",
+     "message": {
+      "text": "Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B013/target.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B307",
+     "message": {
+      "text": "Use of possibly insecure function - consider using safer ast.literal_eval."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/bugs/B017/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B608",
+     "message": {
+      "text": "Possible SQL injection vector through string-based query construction."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D003/target.py"
+        },
+        "region": {
+         "startLine": 21
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-89",
+      "confidence": 0.6
+     }
+    },
+    {
+     "ruleId": "B404",
+     "message": {
+      "text": "Consider possible security implications associated with the subprocess module."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D005/target.py"
+        },
+        "region": {
+         "startLine": 3
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B602",
+     "message": {
+      "text": "subprocess call with shell=True identified, security issue."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D005/target.py"
+        },
+        "region": {
+         "startLine": 14
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B404",
+     "message": {
+      "text": "Consider possible security implications associated with the subprocess module."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D006/target.py"
+        },
+        "region": {
+         "startLine": 3
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B607",
+     "message": {
+      "text": "Starting a process with a partial executable path"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D006/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B603",
+     "message": {
+      "text": "subprocess call - check for execution of untrusted input."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D006/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B403",
+     "message": {
+      "text": "Consider possible security implications associated with pickle module."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D010/target.py"
+        },
+        "region": {
+         "startLine": 4
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-502",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B311",
+     "message": {
+      "text": "Standard pseudo-random generators are not suitable for security/cryptographic purposes."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D012/target.py"
+        },
+        "region": {
+         "startLine": 19
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-330",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B310",
+     "message": {
+      "text": "Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D013/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-22",
+      "confidence": 0.9
+     }
+    },
+    {
+     "ruleId": "B307",
+     "message": {
+      "text": "Use of possibly insecure function - consider using safer ast.literal_eval."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "suite/decoys/D017/target.py"
+        },
+        "region": {
+         "startLine": 15
+        }
+       }
+      }
+     ],
+     "properties": {
+      "cwe": "CWE-78",
+      "confidence": 0.9
+     }
+    }
+   ]
+  }
+ ]
+}

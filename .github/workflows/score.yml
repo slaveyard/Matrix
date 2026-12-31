@@ -1,0 +1,50 @@
+name: score submission
+on:
+  pull_request:
+    paths: ["submissions/**"]
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check every file belongs to the account that opened the pull request
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --name-only -z "$BASE" HEAD -- submissions/ | while IFS= read -r -d '' f; do
+            case "$f" in
+              submissions/named/*/*.sarif)
+                owner="$(printf '%s' "$f" | cut -d/ -f3)"
+                if [ "${owner,,}" != "${AUTHOR,,}" ]; then echo "::error::$f is filed under $owner, but this pull request is from $AUTHOR"; exit 1; fi ;;
+              submissions/anonymous/*.sarif) ;;
+              *) echo "::error::$f: only .sarif files go in submissions/named/<your-login>/ or submissions/anonymous/"; exit 1 ;;
+            esac
+          done
+      - name: Score, live
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p scores
+          git diff --name-only -z --diff-filter=AM "$BASE" HEAD -- submissions/ | while IFS= read -r -d '' f; do
+            out="scores/$(printf '%s' "$f" | tr '/' '_').json"
+            echo "## $f" >> "$GITHUB_STEP_SUMMARY"
+            python3 -m matrix score "$f" --out "$out" | tee /tmp/log.txt
+            { echo '```'; tail -n 3 /tmp/log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scores
+          path: scores/
