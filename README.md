@@ -134,4 +134,16 @@ it. The anonymous board is not tracked: no names and no history. See [SUBMITTING
 - Not built yet: re-analysis of outside suites (Juliet, OWASP Benchmark, Magma, ARVO, BugsInPy) with
   proofs; rewriting the C track in mutation rounds; partial credit for a related CWE (it needs
   MITRE's CWE list, which this repository does not ship yet).
-- License: not chosen yet.
+
+## License
+
+Copyright 2026 Levi Sandoval.
+
+- **The code** (everything outside `suite/`) is under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+- **The bug set** (`suite/`: the bugs, the decoys, their proofs and fixes) is under
+  [CC BY-NC 4.0](suite/LICENSE).
+
+Free to use, study, change and share for any noncommercial purpose, with this notice kept. Any
+commercial use, including selling it, building it into a paid product or service, or using the bug
+set in a commercial benchmark, needs a separate license from Levi Sandoval: ask through
+https://github.com/slaveyard.
